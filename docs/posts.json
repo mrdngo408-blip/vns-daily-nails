@@ -5018,7 +5018,11 @@
     "image": "posts/2026-11-29-fall-102052-62272.jpg",
     "feed_image": "posts/2026-11-29-fall-102052-62272-feed.jpg",
     "slot": "noon",
-    "instagram": null,
+    "instagram": {
+      "feed_id": "18136444123825489",
+      "posted": "2026-11-29T12:00:12-08:00",
+      "story_id": "17969408822980884"
+    },
     "caption": "Long ovals in toasted-chestnut pearl, plum cat-eye and amber tortoise—champagne gold leaf and rhinestone clusters for a luxe fall glow.\nSeasonal inspiration to wear now; searching for the best nails in Modesto, CA.\nBook at Venetian Nail Spa (link in bio) or call 209-408-8597 ✨\n\nHave you tried layering cat-eye shimmer over a glazed-pearl base?\n\nWelcome to all our new friends! What's your dream nail set?\n\n✨ AI-generated design inspiration",
     "hashtags": [
       "#VenetianNailSpaModesto",
@@ -5045,6 +5049,11 @@
     "pose": "04-flat-on-knee",
     "text_model": "gpt-5-mini",
     "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long long oval nails, perfectly manicured, clean cuticles, flawless glazed pearl gel finish, with champagne gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Toasted Chestnut Pearl, Amber Tortoise Brown, Champagne Gold Leaf, Plum Cat-Eye Sheen. Design: One visible hand (dark tan, deep warm-brown skin) gently curved, fingers slightly overlapped on mocha velvet. Long oval nails, all finished in a glazed-pearl overlay for a soft, luminous depth. Thumb + index: solid Toasted Chestnut Pearl with a satin-glazed glow. Middle: Plum Cat-Eye Sheen with a warm vertical shift, finished with a tiny crescent of Champagne Gold Leaf at the base and a delicate champagne-gold rhinestone cluster at the cuticle. Ring (accent): Amber Tortoise Brown marbled across the lower two-thirds with translucent amber fields and espresso flecks, threaded with fine veins of Champagne Gold Leaf; anchored by a compact cluster of mixed champagne crystals and micro-gold beads at the cuticle. Pinky: soft gradient from Toasted Chestnut Pearl into Amber Tortoise with a thin gold-leaf edge along the free edge and a petite rhinestone cluster near the base. All nails read as a coordinated luxe set—tortoise warmth, cat-eye flash, gilded veins and couture rhinestone clusters in champagne gold. Technique emphasis: rhinestone clusters. Seasonal mood (fall): tortoiseshell, gold leaf, cat-eye shimmer, warm metallics. Background: soft mocha velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
-    "quality": "medium"
+    "quality": "medium",
+    "facebook": {
+      "post_id": "271116699414616_122337128864240822",
+      "posted": "2026-11-29T12:00:27-08:00",
+      "story_id": "1641074311099415"
+    }
   }
 ]
