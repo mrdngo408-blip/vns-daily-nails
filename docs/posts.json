@@ -4885,5 +4885,53 @@
       "posted": "2026-11-28T12:00:35-08:00",
       "story_id": "1687057259798820"
     }
+  },
+  {
+    "id": "2026-11-28-fall-161930-2d593",
+    "date": "2026-11-28",
+    "created": "2026-11-28T16:19:30-08:00",
+    "season": "fall",
+    "holiday": null,
+    "title": "Nocturne Rouge Reverie",
+    "palette": [
+      "Deep Wine Red",
+      "Cream Cashmere",
+      "Antique Gold Foil",
+      "Sterling Silver Chrome"
+    ],
+    "palette_text": "Deep Wine Red, Cream Cashmere, Antique Gold Foil, Sterling Silver Chrome",
+    "technique": "3D chrome water droplets",
+    "background": "chocolate brown ribbed knit sweater",
+    "image": "posts/2026-11-28-fall-161930-2d593.jpg",
+    "feed_image": "posts/2026-11-28-fall-161930-2d593-feed.jpg",
+    "slot": "evening",
+    "instagram": null,
+    "caption": "Deep wine matte meets cream cashmere with antique gold foil and mirror silver dew — a luxe fall look. Soft-matte fields play with glossy chrome droplets for just the right contrast. A seasonal design to inspire your next Modesto manicure. Book at Venetian Nail Spa — link in bio or call 209-408-8597 ✨\n\nWhich detail makes it yours — silver dewdrops or gold foil shards?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#LongSquareNails",
+      "#FallNails",
+      "#WineRedNails"
+    ],
+    "full_caption": "Deep wine matte meets cream cashmere with antique gold foil and mirror silver dew — a luxe fall look. Soft-matte fields play with glossy chrome droplets for just the right contrast. A seasonal design to inspire your next Modesto manicure. Book at Venetian Nail Spa — link in bio or call 209-408-8597 ✨\n\nWhich detail makes it yours — silver dewdrops or gold foil shards?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #LongSquareNails #FallNails #WineRedNails",
+    "alt_text": "One hand with light-medium skin and long coffin-shaped nails; matte burgundy and a nude accent nail with gold foil and small silver studs, resting on a brown knitted fabric. AI-generated image.",
+    "question": "Which detail makes it yours — silver dewdrops or gold foil shards?",
+    "welcome": "So happy you found us! What nail look are you planning next?",
+    "seo_phrase": "Modesto manicure",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "square",
+    "skin": "light tan",
+    "finish": "soft matte with glossy accents",
+    "color_focus": "wine red, cream and gold foil",
+    "design": "One visible hand (light-tan skin) resting on a chocolate-brown ribbed knit sweater. Long square nails: thumb, index and middle are painted in a soft-matte deep wine red with scattered high-gloss accents where the light catches; the ring finger is a cream cashmere matte canvas layered with torn antique gold foil shards artfully placed toward the tip; the pinky shows a micro-marbled sliver of warm tortoiseshell in chocolate and amber tones framed by a whisper of gold foil. 3D sterling silver chrome water-droplet beads are clustered sparingly across the wine-red nails and at the base of the cream accent, polished to a mirror gloss so they read like dewdrops on matte velvet. Subtle glossy crescent reflections and tiny gold foil flakes tie every nail together for a luxe, cohesive autumn set.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 9/10 - none",
+    "pose": "02-diagonal-on-knit",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand seen from the back at a steep diagonal, fingers relaxed and gently curved, pointing down toward the lower left, resting on a soft knit surface; four long nails in sharp focus stacked diagonally from top to bottom, the thumb softly out of focus at the top left; very shallow depth of field. NAILS: long square nails, perfectly manicured, clean cuticles, flawless soft matte with glossy accents gel finish, with silver accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Deep Wine Red, Cream Cashmere, Antique Gold Foil, Sterling Silver Chrome. Design: One visible hand (light-tan skin) resting on a chocolate-brown ribbed knit sweater. Long square nails: thumb, index and middle are painted in a soft-matte deep wine red with scattered high-gloss accents where the light catches; the ring finger is a cream cashmere matte canvas layered with torn antique gold foil shards artfully placed toward the tip; the pinky shows a micro-marbled sliver of warm tortoiseshell in chocolate and amber tones framed by a whisper of gold foil. 3D sterling silver chrome water-droplet beads are clustered sparingly across the wine-red nails and at the base of the cream accent, polished to a mirror gloss so they read like dewdrops on matte velvet. Subtle glossy crescent reflections and tiny gold foil flakes tie every nail together for a luxe, cohesive autumn set. Technique emphasis: 3D chrome water droplets. Seasonal mood (fall): tortoiseshell, gold leaf, cat-eye shimmer, warm metallics. Background: soft chocolate brown ribbed knit sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
