@@ -5111,5 +5111,53 @@
       "posted": "2026-12-01T09:00:24-08:00",
       "story_id": "2322385724996987"
     }
+  },
+  {
+    "id": "2026-12-01-winter-102942-a3c55",
+    "date": "2026-12-01",
+    "created": "2026-12-01T10:29:43-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Frosted Sapphire Cat-Eye",
+    "palette": [
+      "Midnight Sapphire Cat-Eye",
+      "Icy Pearl Sheer Jelly",
+      "Silver Frost Micro-Glitter",
+      "Antique Gold Accent"
+    ],
+    "palette_text": "Midnight Sapphire Cat-Eye, Icy Pearl Sheer Jelly, Silver Frost Micro-Glitter, Antique Gold Accent",
+    "technique": "cat-eye magnetic gel",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-01-winter-102942-a3c55.jpg",
+    "feed_image": "posts/2026-12-01-winter-102942-a3c55-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Sheer midnight-sapphire cat-eye meets icy pearl jelly for a luxe winter statement. ❄️\nA hand-painted snowflake and crystal on the accent nail, finished with a thin antique-gold cuticle line.\nSeasonal inspiration from your favorite nail spa on McHenry Ave.\nBook at Venetian Nail Spa (link in bio) or call 209-408-8597\n\nDo you prefer a cool-blue frost or warm gold sparkle for winter evenings?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#VelvetCatEye",
+      "#CoffinNails",
+      "#WinterNails"
+    ],
+    "full_caption": "Sheer midnight-sapphire cat-eye meets icy pearl jelly for a luxe winter statement. ❄️\nA hand-painted snowflake and crystal on the accent nail, finished with a thin antique-gold cuticle line.\nSeasonal inspiration from your favorite nail spa on McHenry Ave.\nBook at Venetian Nail Spa (link in bio) or call 209-408-8597\n\nDo you prefer a cool-blue frost or warm gold sparkle for winter evenings?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #VelvetCatEye #CoffinNails #WinterNails",
+    "alt_text": "Single light-medium skinned hand with long coffin nails: two metallic navy nails, a translucent nail with a white snowflake, and two glittery pale nails; two crystal-studded rings and a black ribbed sweater sleeve against dark fabric. AI-generated image.",
+    "question": "Do you prefer a cool-blue frost or warm gold sparkle for winter evenings?",
+    "welcome": "Just found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?",
+    "seo_phrase": "nail spa on McHenry Ave",
+    "style": "luxe",
+    "skin_step": "white",
+    "length": "long",
+    "shape": "coffin",
+    "skin": "fair white",
+    "finish": "sheer jelly",
+    "color_focus": null,
+    "design": "One visible hand (fair white skin) palm-down on a charcoal cashmere sweater. Long coffin nails with a luminous sheer-jelly finish. Thumb and pinky are Icy Pearl Sheer Jelly with a soft silver-frost micro-glitter fade from the tip inward, like frost on glass. Index and middle are deep Midnight Sapphire Cat-Eye magnetic gel — a velvet, shifting beam runs vertically across each nail when tilted, creating a luxe 3D light strip. Ring finger is a translucent ice-blue jelly canvas with a hand-painted fine white snowflake centered mid-nail, a single clear crystal at its core, and a delicate antique-gold micro-line hugging the cuticle for warmth. Tiny gold micro-beads accent the base of the two sapphire nails to tie the metal detail through the set. Overall look: cohesive winter glam, glossy sheer depth with magnetic cat-eye drama, icy crystals and warm gold touches.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 9/10 - no issues",
+    "pose": "06-upright-sleeve",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand held upright with the back of the hand facing the camera, fingers pointing straight up and gently spread, a ribbed sweater sleeve covering the wrist, two sparkly rings, soft warm side light against a dark background. NAILS: long coffin nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Midnight Sapphire Cat-Eye, Icy Pearl Sheer Jelly, Silver Frost Micro-Glitter, Antique Gold Accent. Design: One visible hand (fair white skin) palm-down on a charcoal cashmere sweater. Long coffin nails with a luminous sheer-jelly finish. Thumb and pinky are Icy Pearl Sheer Jelly with a soft silver-frost micro-glitter fade from the tip inward, like frost on glass. Index and middle are deep Midnight Sapphire Cat-Eye magnetic gel — a velvet, shifting beam runs vertically across each nail when tilted, creating a luxe 3D light strip. Ring finger is a translucent ice-blue jelly canvas with a hand-painted fine white snowflake centered mid-nail, a single clear crystal at its core, and a delicate antique-gold micro-line hugging the cuticle for warmth. Tiny gold micro-beads accent the base of the two sapphire nails to tie the metal detail through the set. Overall look: cohesive winter glam, glossy sheer depth with magnetic cat-eye drama, icy crystals and warm gold touches. Technique emphasis: cat-eye magnetic gel. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, fair white skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
