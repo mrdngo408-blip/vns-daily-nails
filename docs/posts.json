@@ -5245,7 +5245,11 @@
     "image": "posts/2026-12-02-winter-084320-1c616.jpg",
     "feed_image": "posts/2026-12-02-winter-084320-1c616-feed.jpg",
     "slot": "morning",
-    "instagram": null,
+    "instagram": {
+      "feed_id": "18204452890382447",
+      "posted": "2026-12-02T09:00:14-08:00",
+      "story_id": "18175117093476940"
+    },
     "caption": "Long tapered-square luxe — soft-matte emerald, pearl-frost accent and scattered antique gold leaf with tiny crystal snowflakes.\nVelvet matte fields meet glossy frost tips for winter nights. ❄️\nFor gel nails in Modesto, book at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich finger would you choose for the crystal snowflake — index or ring?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration",
     "hashtags": [
       "#VenetianNailSpaModesto",
@@ -5272,6 +5276,11 @@
     "pose": "01-curled-over-fabric",
     "text_model": "gpt-5-mini",
     "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single left hand seen from the back, entering from the right side of the frame, fingers pointing to the left and gently curled, resting on and lightly holding a fold of soft fabric. The index finger is on top, then middle, ring and pinky stacked diagonally below it, each slightly lower and more curled, softly separated so all four nails are fully visible. The thumb is tucked behind the fabric and not visible. Camera slightly above, close crop from the knuckles to the nail tips, hand centered. A thin dainty gold band on the ring finger. NAILS: long tapered square nails, perfectly manicured, clean cuticles, flawless soft matte with glossy accents gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Deep Emerald Green, Pearl Frost White, Antique Gold Leaf, Icy Glacier Blue. Design: One visible hand (medium-tan skin) gently splayed on deep emerald velvet. Long tapered-square nails: thumb, index and middle painted in a soft-matte Deep Emerald Green; each of those has a narrow glossy Icy Glacier Blue frost stripe that starts mid-nail and fades to the tip. Ring finger is a luminous Pearl Frost White base finished glossy, scattered with irregular Antique Gold Leaf flakes and a tiny cluster of clear crystal snowflakes near the cuticle. Pinky is matte emerald with a fine glossy gold crescent at the cuticle and a single micro snowflake near the tip. All matte fields feel velvety; glossy frost tips and gold-leaf shards catch the light for a luxe, winter-ready contrast. Technique emphasis: gold leaf flakes. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, medium tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
-    "quality": "medium"
+    "quality": "medium",
+    "facebook": {
+      "post_id": "271116699414616_122337631436240822",
+      "posted": "2026-12-02T09:00:31-08:00",
+      "story_id": "2385593788910093"
+    }
   }
 ]
