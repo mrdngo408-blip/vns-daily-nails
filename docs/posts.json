@@ -5282,5 +5282,53 @@
       "posted": "2026-12-02T09:00:31-08:00",
       "story_id": "2385593788910093"
     }
+  },
+  {
+    "id": "2026-12-03-winter-110416-c7dc1",
+    "date": "2026-12-03",
+    "created": "2026-12-03T11:04:16-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Winter Jewel Galaxy",
+    "palette": [
+      "Burgundy Velvet",
+      "Deep Emerald",
+      "Champagne Gold",
+      "Rose Gold Micro-Glitter"
+    ],
+    "palette_text": "Burgundy Velvet, Deep Emerald, Champagne Gold, Rose Gold Micro-Glitter",
+    "technique": "galaxy sparkle ombre",
+    "background": "ivory chunky knit sweater",
+    "image": "posts/2026-12-03-winter-110416-c7dc1.jpg",
+    "feed_image": "posts/2026-12-03-winter-110416-c7dc1-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Burgundy and emerald melt into a velvet cat-eye galaxy with rose-gold starlight. ❄️\nA single crystalline snowflake on the ring finger keeps it quietly luxe.\nAs your Central Valley nail salon, Venetian Nail Spa loves this season's jewel — book at Venetian Nail Spa (link in bio) or call 209-408-8597\n\nWould you keep the snowflake accent or swap it for a tiny rose-gold star?\n\nWelcome, new friends! What nail trend has caught your eye lately?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#BurgundyOmbre",
+      "#VelvetCatEye",
+      "#WinterNails"
+    ],
+    "full_caption": "Burgundy and emerald melt into a velvet cat-eye galaxy with rose-gold starlight. ❄️\nA single crystalline snowflake on the ring finger keeps it quietly luxe.\nAs your Central Valley nail salon, Venetian Nail Spa loves this season's jewel — book at Venetian Nail Spa (link in bio) or call 209-408-8597\n\nWould you keep the snowflake accent or swap it for a tiny rose-gold star?\n\nWelcome, new friends! What nail trend has caught your eye lately?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #BurgundyOmbre #VelvetCatEye #WinterNails",
+    "alt_text": "A single dark-skinned hand seen from the back with long stiletto-shaped nails in a green-to-burgundy glitter ombré and gold flecks, a white snowflake on the ring nail and a thin gold ring near the base, resting on white knit fabric. AI-generated image.",
+    "question": "Would you keep the snowflake accent or swap it for a tiny rose-gold star?",
+    "welcome": "Welcome, new friends! What nail trend has caught your eye lately?",
+    "seo_phrase": "Central Valley nail salon",
+    "style": "luxe",
+    "skin_step": "dark tan",
+    "length": "long",
+    "shape": "almond",
+    "skin": "dark tan, deep warm brown",
+    "finish": "velvet cat-eye",
+    "color_focus": "burgundy, emerald and gold",
+    "design": "One visible hand (dark tan, deep warm-brown skin) gently splayed on an ivory chunky knit sweater. Long almond nails, all finished in a velvet cat-eye sheen. Each nail shows a galaxy sparkle ombre: deep emerald at the cuticle that fades into a rich burgundy at the tip, with the cat-eye shimmer creating a soft, linear aurora through the center. Tiny rose-gold micro-glitter 'stars' and champagne-gold flecks are scattered across the ombre like constellations, denser toward the middle of each nail for a sparkling depth. The ring finger is the accent: a delicate frost-white hand-painted snowflake centered on the burgundy tip, a single tiny crystal at its center, and a thin rose-gold crescent at the cuticle to tie the metallics together. All nails read as one cohesive luxe winter galaxy set — velvet, jewel tones, and subtle frost effects.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 9/10 - none",
+    "pose": "02-diagonal-on-knit",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand seen from the back at a steep diagonal, fingers relaxed and gently curved, pointing down toward the lower left, resting on a soft knit surface; four long nails in sharp focus stacked diagonally from top to bottom, the thumb softly out of focus at the top left; very shallow depth of field. NAILS: long almond nails, perfectly manicured, clean cuticles, flawless velvet cat-eye gel finish, with rose gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Burgundy Velvet, Deep Emerald, Champagne Gold, Rose Gold Micro-Glitter. Design: One visible hand (dark tan, deep warm-brown skin) gently splayed on an ivory chunky knit sweater. Long almond nails, all finished in a velvet cat-eye sheen. Each nail shows a galaxy sparkle ombre: deep emerald at the cuticle that fades into a rich burgundy at the tip, with the cat-eye shimmer creating a soft, linear aurora through the center. Tiny rose-gold micro-glitter 'stars' and champagne-gold flecks are scattered across the ombre like constellations, denser toward the middle of each nail for a sparkling depth. The ring finger is the accent: a delicate frost-white hand-painted snowflake centered on the burgundy tip, a single tiny crystal at its center, and a thin rose-gold crescent at the cuticle to tie the metallics together. All nails read as one cohesive luxe winter galaxy set — velvet, jewel tones, and subtle frost effects. Technique emphasis: galaxy sparkle ombre. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft ivory chunky knit sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
