@@ -20,19 +20,18 @@ Environment:
 import datetime as dt
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from zoneinfo import ZoneInfo
+from posting_schedule import PACIFIC as TZ
 
 ROOT = Path(__file__).resolve().parent
 POSTS_JSON = ROOT / "docs" / "posts.json"
 LAST_RUN = ROOT / ".last_run.json"
-TZ = ZoneInfo("America/Los_Angeles")
-SLOT_HOURS = {"morning": 9, "noon": 12, "evening": 18}
 
 SECRET_TOKEN = os.getenv("IG_ACCESS_TOKEN", "").strip()
 # Instagram-login tokens start with "IG" and use graph.instagram.com (60 days, auto-renewed).
@@ -44,6 +43,31 @@ GRAPH = f"{GRAPH_HOST}/{os.getenv('GRAPH_VERSION', 'v23.0')}"
 IG_USER = "me" if IG_LOGIN else os.getenv("IG_USER_ID", "").strip()
 TOKEN_FILE = ROOT / "secure" / "ig_token.enc"
 TOKEN = SECRET_TOKEN
+
+
+class MetaAPIError(RuntimeError):
+    def __init__(self, platform, status, body):
+        self.status = status
+        super().__init__(f"{platform} API error {status}: {body}")
+
+
+class PublicationUncertain(RuntimeError):
+    """Meta may have published the media without returning a usable receipt."""
+
+
+def confirmed_publish(request, *id_fields):
+    try:
+        result = request()
+        for field in id_fields:
+            if result.get(field):
+                return result[field]
+        raise ValueError("Meta returned no publication ID")
+    except MetaAPIError as exc:
+        if 400 <= exc.status < 500 and exc.status != 408:
+            raise
+        raise PublicationUncertain(f"Meta publication outcome is unknown (HTTP {exc.status}).") from None
+    except (OSError, ValueError, AttributeError) as exc:
+        raise PublicationUncertain(f"Meta publication outcome is unknown ({type(exc).__name__}).") from None
 
 
 # ---------------------------------------------------------------- token storage
@@ -109,7 +133,7 @@ def api(method, path, params):
         body = e.read().decode(errors="replace")
         for t in (TOKEN, SECRET_TOKEN):
             body = body.replace(t, "***") if t else body
-        raise RuntimeError(f"Instagram API error {e.code}: {body[:400]}") from None
+        raise MetaAPIError("Instagram", e.code, body[:400]) from None
 
 
 def _use_host(host):
@@ -198,8 +222,9 @@ def publish(image_url, caption=None, story=False, alt_text=None):
             params["alt_text"] = alt_text
     container = _create_container(params)
     wait_ready(container)
-    media_id = api("POST", f"{IG_USER}/media_publish", {"creation_id": container})["id"]
-    return media_id
+    return confirmed_publish(
+        lambda: api("POST", f"{IG_USER}/media_publish", {"creation_id": container}), "id"
+    )
 
 
 def public_url(rel_path):
@@ -208,15 +233,15 @@ def public_url(rel_path):
     return f"https://raw.githubusercontent.com/{repo}/{branch}/docs/{rel_path}"
 
 
-def wait_for_slot(slot):
-    if slot not in SLOT_HOURS:
+def wait_for_slot(publish_at):
+    if not publish_at:
         return
+    target = dt.datetime.fromisoformat(publish_at)
     now = dt.datetime.now(TZ)
-    target = now.replace(hour=SLOT_HOURS[slot], minute=0, second=0, microsecond=0)
-    secs = (target - now).total_seconds()
-    if 0 < secs < 2 * 3600:
-        print(f"Waiting {int(secs // 60)} min until {target.strftime('%I:%M %p')} Pacific to post...")
-        time.sleep(secs)
+    seconds = (target - now).total_seconds()
+    if seconds > 0:
+        print(f"WAITING target={target.isoformat()} seconds={seconds:.0f}", flush=True)
+        time.sleep(seconds)
 
 
 # ---------------------------------------------------------------- Facebook Page
@@ -236,7 +261,7 @@ def fb_call(method, path, params, token):
         body = e.read().decode(errors="replace")
         for t in (token, TOKEN, SECRET_TOKEN):
             body = body.replace(t, "***") if t else body
-        raise RuntimeError(f"Facebook API error {e.code}: {body[:400]}") from None
+        raise MetaAPIError("Facebook", e.code, body[:400]) from None
 
 
 def facebook_page():
@@ -265,154 +290,193 @@ def facebook_page():
 def post_to_facebook(p):
     page = facebook_page()
     if not page:
-        return None
+        raise RuntimeError("Facebook Page connection is unavailable.")
     base = {"url": public_url(p["feed_image"]), "caption": p["full_caption"], "published": "true"}
     extra = {}
     if p.get("alt_text"):
         extra["alt_text_custom"] = p["alt_text"]
-    extra["place"] = page["id"]                      # check in at the salon
-    r, last = None, None
-    for opt in (extra, {k: v for k, v in extra.items() if k != "place"}, {}):
+    extra["place"] = page["id"]
+    options = [extra, {k: v for k, v in extra.items() if k != "place"}, {}]
+    unique_options = [op for i, op in enumerate(options) if op not in options[:i]]
+    for index, opt in enumerate(unique_options):
         try:
-            r = fb_call("POST", f"{page['id']}/photos", {**base, **opt}, page["access_token"])
+            post_id = confirmed_publish(
+                lambda: fb_call("POST", f"{page['id']}/photos", {**base, **opt}, page["access_token"]),
+                "post_id", "id",
+            )
             if opt != extra:
                 print(f"  Facebook didn't accept {', '.join(k for k in extra if k not in opt)} - posted without it.")
-            break
-        except RuntimeError as e:
-            last = e
-    if r is None:
-        raise last
-    return {"post_id": r.get("post_id") or r.get("id"),
-            "posted": dt.datetime.now(TZ).isoformat(timespec="seconds")}
+            return post_id
+        except MetaAPIError as exc:
+            if exc.status != 400 or index == len(unique_options) - 1:
+                raise
 
 
 def post_fb_story(p):
     """Facebook Page Story with the full 9:16 image (upload unpublished photo, then publish as a story)."""
     page = facebook_page()
     if not page:
-        return None
+        raise RuntimeError("Facebook Page connection is unavailable.")
     photo = fb_call("POST", f"{page['id']}/photos",
                     {"url": public_url(p["image"]), "published": "false"}, page["access_token"])
-    r = fb_call("POST", f"{page['id']}/photo_stories", {"photo_id": photo["id"]}, page["access_token"])
-    return r.get("post_id") or r.get("id") or True
+    return confirmed_publish(
+        lambda: fb_call("POST", f"{page['id']}/photo_stories", {"photo_id": photo["id"]}, page["access_token"]),
+        "post_id", "id", "success",
+    )
 
 
-def add_fb_story(p):
-    if os.getenv("POST_FB_STORY", "1") == "0" or not p.get("facebook") or p["facebook"].get("error"):
-        return
-    try:
-        sid = post_fb_story(p)
-        if sid:
-            p["facebook"]["story_id"] = sid
-            p["facebook"].pop("story_error", None)
-            print(f"Shared {p['id']} to Facebook Story: {sid}")
-    except Exception as e:  # noqa: BLE001
-        p["facebook"]["story_error"] = str(e)[:300]
-        print(f"Facebook Story failed for {p['id']}: {e}")
+DESTINATIONS = {
+    "instagram_feed": ("instagram", "feed_id", "error"),
+    "instagram_story": ("instagram", "story_id", "story_error"),
+    "facebook_feed": ("facebook", "post_id", "error"),
+    "facebook_story": ("facebook", "story_id", "story_error"),
+}
 
 
-def facebook_story_only():
-    """[fb-story-test]: add a Facebook Story for the newest post already on the Facebook Page."""
-    global IG_USER
-    IG_USER = os.getenv("IG_USER_ID", "").strip()
-    posts = json.loads(POSTS_JSON.read_text())
-    todo = [p for p in posts if p.get("facebook") and not p["facebook"].get("error")
-            and not p["facebook"].get("story_id")]
-    if not todo:
-        print("Nothing to share to Facebook Stories.")
-        return
-    add_fb_story(todo[-1])
+def has_receipt(post, destination):
+    platform, receipt, _ = DESTINATIONS[destination]
+    return bool((post.get(platform) or {}).get(receipt))
+
+
+def can_attempt(post, destination):
+    return (not has_receipt(post, destination)
+            and destination not in post.get("publication_pending", {}))
+
+
+def eligible_destinations(post):
+    if not has_receipt(post, "instagram_feed"):
+        return ["instagram_feed"] if can_attempt(post, "instagram_feed") else []
+    destinations = []
+    if os.getenv("POST_STORY", "1") != "0" and can_attempt(post, "instagram_story"):
+        destinations.append("instagram_story")
+    if os.getenv("POST_FACEBOOK", "1") != "0":
+        if can_attempt(post, "facebook_feed"):
+            destinations.append("facebook_feed")
+        if (os.getenv("POST_FB_STORY", "1") != "0" and has_receipt(post, "facebook_feed")
+                and can_attempt(post, "facebook_story")):
+            destinations.append("facebook_story")
+    return destinations
+
+
+def save_checkpoint(posts, label):
+    """Persist the attempt before Meta receives it, and the receipt after Meta confirms it."""
     POSTS_JSON.write_text(json.dumps(posts, indent=2, ensure_ascii=False))
-    if todo[-1]["facebook"].get("story_error"):
-        sys.exit(1)
+    if os.getenv("PERSIST_PUBLICATION") == "1":
+        subprocess.run(["git", "add", "docs/posts.json"], cwd=ROOT, check=True)
+        subprocess.run(["git", "commit", "-m", label], cwd=ROOT, check=True)
+        subprocess.run(["git", "push"], cwd=ROOT, check=True)
 
 
-def facebook_only():
-    """[fb-test]: share the newest Instagram post to Facebook (if it isn't there yet)."""
-    global IG_USER
-    IG_USER = os.getenv("IG_USER_ID", "").strip()
-    posts = json.loads(POSTS_JSON.read_text())
-    todo = [p for p in posts if p.get("instagram") and not p["instagram"].get("error")
-            and not (p.get("facebook") and not p["facebook"].get("error"))]
-    if not todo:
-        print("Nothing to share to Facebook.")
-        return
-    p = todo[-1]
+def attempt_publication(posts, post, destination, send):
+    if not can_attempt(post, destination):
+        print(f"SKIPPED destination={destination} post={post['id']}: "
+              "already published or awaiting review.")
+        return True
+
+    platform, receipt, error = DESTINATIONS[destination]
+    pending = post.setdefault("publication_pending", {})
+    pending[destination] = dt.datetime.now(TZ).isoformat(timespec="seconds")
+    save_checkpoint(posts, f"Reserve {destination} for {post['id']}")
+    result = post.get(platform) or {}
+    post[platform] = result
     try:
-        res = post_to_facebook(p)
-        if res:
-            p["facebook"] = res
-            print(f"Shared {p['id']} to Facebook: {res}")
-    except Exception as e:  # noqa: BLE001
-        p["facebook"] = {"error": str(e)[:300]}
-        print(f"FAILED Facebook share: {e}")
-        POSTS_JSON.write_text(json.dumps(posts, indent=2, ensure_ascii=False))
-        sys.exit(1)
-    POSTS_JSON.write_text(json.dumps(posts, indent=2, ensure_ascii=False))
+        result[receipt] = send()
+    except Exception as exc:  # noqa: BLE001
+        result[error] = str(exc)[:300]
+        if isinstance(exc, PublicationUncertain):
+            print(f"FAILED destination={destination} post={post['id']}: {exc} Review Meta before retrying.")
+        else:
+            del pending[destination]
+            print(f"FAILED destination={destination} post={post['id']}: {exc}")
+        ok = False
+    else:
+        del pending[destination]
+        result.pop(error, None)
+        if receipt in ("feed_id", "post_id"):
+            result["posted"] = dt.datetime.now(TZ).isoformat(timespec="seconds")
+        print(f"PUBLISHED destination={destination} post={post['id']} remote_id={result[receipt]}")
+        ok = True
+
+    if not pending:
+        del post["publication_pending"]
+    save_checkpoint(posts, f"Record {destination} result for {post['id']}")
+    return ok
+
+
+def send_to(post, destination):
+    if destination == "instagram_feed":
+        return publish(public_url(post["feed_image"]), caption=post["full_caption"], alt_text=post.get("alt_text"))
+    if destination == "instagram_story":
+        return publish(public_url(post["image"]), story=True)
+    if destination == "facebook_feed":
+        return post_to_facebook(post)
+    return post_fb_story(post)
 
 
 def main():
-    if os.getenv("FB_STORY_TEST") == "1":
-        return facebook_story_only()
-    if os.getenv("FB_TEST") == "1":
-        return facebook_only()
+    global IG_USER
+    fb_test = os.getenv("FB_TEST") == "1"
+    fb_story_test = os.getenv("FB_STORY_TEST") == "1"
+    if not (LAST_RUN.exists() or os.getenv("POST_LATEST") == "1" or fb_test or fb_story_test):
+        print("SKIPPED publication: no post selected by this run.")
+        return
+    posts = json.loads(POSTS_JSON.read_text())
+    if fb_test or fb_story_test:
+        IG_USER = os.getenv("IG_USER_ID", "").strip()
+        destination = "facebook_story" if fb_story_test else "facebook_feed"
+        prerequisite = "facebook_feed" if fb_story_test else "instagram_feed"
+        waiting = [p for p in posts if not p.get("test") and has_receipt(p, prerequisite)
+                   and can_attempt(p, destination)]
+        if fb_story_test and os.getenv("POST_FB_STORY", "1") == "0":
+            print("SKIPPED publication: Facebook Stories are disabled.")
+            return
+        if not waiting:
+            print(f"SKIPPED destination={destination}: no eligible gallery post.")
+            return
+        post = waiting[-1]
+        if not attempt_publication(posts, post, destination, lambda: send_to(post, destination)):
+            sys.exit(1)
+        return
+
     if LAST_RUN.exists():
         run = json.loads(LAST_RUN.read_text())
-    elif os.getenv("POST_LATEST") == "1":
-        latest = [p for p in json.loads(POSTS_JSON.read_text()) if not p.get("test")
-                  and not (p.get("instagram") and not p["instagram"].get("error"))]
+    else:
+        latest = [p for p in posts if not p.get("test") and can_attempt(p, "instagram_feed")]
         if not latest:
-            print("Nothing waiting to be posted.")
+            print("SKIPPED publication: no gallery post waiting for its Instagram feed publication.")
             return
         run = {"ids": [latest[-1]["id"]], "slot": None}
-    else:
-        print("No new post this run.")
+    if not run.get("slot") and os.getenv("POST_NOW") != "1":
+        print("SKIPPED publication: manual run without 'post to Instagram'.")
         return
-    slot = run.get("slot")
-    if not slot and os.getenv("POST_NOW") != "1":
-        print("Manual run without 'post to Instagram' - skipping Instagram.")
+    selected = [p for p in posts if p["id"] in run["ids"] and not p.get("test")]
+    if not selected:
+        print("FAILED publication: selected post is missing from the gallery.")
+        sys.exit(1)
+    active = [p for p in selected if eligible_destinations(p)]
+    if not active:
+        print("SKIPPED publication: selected posts are complete or awaiting manual review.")
         return
     if not SECRET_TOKEN:
-        print("Instagram is not connected yet (IG_ACCESS_TOKEN missing) - skipping.")
-        return
-    global IG_USER
-    print("Token type:", "Instagram login" if IG_LOGIN else "Facebook / system user")
-    if IG_LOGIN:
-        maybe_refresh(load_token())
-    IG_USER = check_account()
-
-    wait_for_slot(slot)
-    posts = json.loads(POSTS_JSON.read_text())
-    failed = False
-    for p in posts:
-        if p["id"] not in run["ids"] or p.get("test") or (p.get("instagram") and not p["instagram"].get("error")):
-            continue
+        print("FAILED publication: IG_ACCESS_TOKEN is missing.")
+        sys.exit(1)
+    if any(destination.startswith("instagram") for p in active for destination in eligible_destinations(p)):
+        print("Token type:", "Instagram login" if IG_LOGIN else "Facebook / system user")
+        if IG_LOGIN:
+            maybe_refresh(load_token())
         try:
-            feed_id = publish(public_url(p["feed_image"]), caption=p["full_caption"], alt_text=p.get("alt_text"))
-            result = {"feed_id": feed_id, "posted": dt.datetime.now(TZ).isoformat(timespec="seconds")}
-            if os.getenv("POST_STORY", "1") != "0":
-                try:
-                    result["story_id"] = publish(public_url(p["image"]), story=True)
-                except Exception as e:  # noqa: BLE001
-                    result["story_error"] = str(e)[:300]
-            p["instagram"] = result
-            print(f"Posted {p['id']} to Instagram: {result}")
-            if os.getenv("POST_FACEBOOK", "1") != "0":
-                try:
-                    fb = post_to_facebook(p)
-                    if fb:
-                        p["facebook"] = fb
-                        print(f"Shared {p['id']} to Facebook: {fb}")
-                        add_fb_story(p)
-                except Exception as e:  # noqa: BLE001
-                    p["facebook"] = {"error": str(e)[:300]}
-                    print(f"FAILED Facebook share for {p['id']}: {e}")
-                    failed = True
-        except Exception as e:  # noqa: BLE001
-            p["instagram"] = {"error": str(e)[:300]}
-            print(f"FAILED to post {p['id']}: {e}")
-            failed = True
-    POSTS_JSON.write_text(json.dumps(posts, indent=2, ensure_ascii=False))
+            IG_USER = check_account()
+        except RuntimeError as exc:
+            print(f"FAILED publication: {exc}")
+            sys.exit(1)
+
+    wait_for_slot(run.get("publish_at"))
+    failed = False
+    for p in active:
+        for destination in DESTINATIONS:
+            if destination in eligible_destinations(p):
+                ok = attempt_publication(posts, p, destination, lambda: send_to(p, destination))
+                failed = failed or not ok
     if failed:
         sys.exit(1)
 
