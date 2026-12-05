@@ -5358,7 +5358,10 @@
     "image": "posts/2026-12-05-winter-114403-ed55b.jpg",
     "feed_image": "posts/2026-12-05-winter-114403-ed55b-feed.jpg",
     "slot": null,
-    "instagram": null,
+    "instagram": {
+      "feed_id": "18142303765725553",
+      "posted": "2026-12-05T11:44:25-08:00"
+    },
     "caption": "A winter wardrobe staple: sheer silk-bisque with crisp deep French white tips and a single champagne-gold fleck for soft glow. High-gloss medium-almond length that reads timeless and modern. We’re a nail salon in Modesto — book at Venetian Nail Spa (link in bio) or call 209-408-8597 ✨\n\nWhat's your favorite small luxury to pair with a fresh French mani?\n\nFirst time here? Welcome to Venetian Nail Spa! Are you more of a classic or a bold nail person?\n\n✨ AI-generated design inspiration",
     "hashtags": [
       "#VenetianNailSpaModesto",
@@ -5385,9 +5388,6 @@
     "pose": "03-curled-claw-denim",
     "text_model": "gpt-5-mini",
     "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand with the fingers loosely curled toward the camera, seen from the back of the fingers, nails pointing to the right and stacked one above another like steps, fingertips resting near the frayed edge of fabric; two gold rings on the fingers; warm, softly blurred background. NAILS: a CLASSIC FRENCH TIP set on medium almond nails: sheer natural pink/nude base on every nail with a crisp, clean, evenly curved tip line (deep French white tips). Add a small, delicate design accent on only one or two nails (a delicate champagne gold foil fleck); the rest stay clean classic French. Flawless high-gloss gel finish, clean cuticles. Elegant, timeless and understated - no heavy chrome, no big crystals, no busy patterns. Color palette: Sheer Silk Bisque, Deep French White, Champagne Gold Foil. Design: One visible hand (deep dark brown skin of a Black woman) fingers elegantly arched and slightly fanned, resting on a charcoal cashmere sweater. Long, medium-almond nails with a sheer silk-bisque base and perfectly crisp deep French white tips (classic smile lines). All nails are high-gloss; the ring finger wears a single delicate champagne gold foil fleck placed just above the smile line so it catches the light without overpowering the set. Nails are balanced, refined, winter-luxe — no large crystals, just a whisper of metallic warmth against the pale tips. Technique emphasis: classic French tip with a delicate design accent. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, deep dark brown, a Black woman's skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
-    "quality": "medium",
-    "publication_pending": {
-      "instagram_feed": "2026-12-05T11:44:09-08:00"
-    }
+    "quality": "medium"
   }
 ]
