@@ -7,7 +7,7 @@ Results go to docs/posts/ and docs/posts.json (shown on the gallery page).
 
 Environment variables:
   OPENAI_API_KEY   required (unless MOCK=1)
-  MODE             "slot" (scheduled: 9 AM / 6 PM post), "one" (one post now),
+  MODE             "slot" (scheduled: 9 AM / 12 PM / 6 PM Pacific), "one" (one post now),
                    or "samples" (one post per season)
   FORCE_SEASON     optional: winter / spring / summer / fall
   IMAGE_QUALITY    optional: high (default) / medium / low
@@ -24,16 +24,17 @@ import random
 import sys
 import time
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFont
+
+from posting_schedule import PACIFIC as TZ, eligible_slots, slot_time
+from publish import eligible_destinations
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 POSTS_DIR = DOCS / "posts"
 POSTS_JSON = DOCS / "posts.json"
 STATUS_JSON = DOCS / "status.json"
-TZ = ZoneInfo("America/Los_Angeles")
 
 IMAGE_MODELS = [m for m in os.getenv("IMAGE_MODELS", "gpt-image-2,gpt-image-1.5,gpt-image-1").split(",") if m]
 TEXT_MODELS = [m for m in os.getenv("TEXT_MODELS", "gpt-5-mini,gpt-4.1-mini,gpt-4o-mini").split(",") if m]
@@ -854,26 +855,6 @@ def to_9x16(raw: bytes) -> Image.Image:
     return img.resize((1080, 1920), Image.LANCZOS)
 
 
-# ---------------------------------------------------------------- schedule
-SLOTS = {"morning": 9, "noon": 12, "evening": 18}  # 9 AM, 12 PM and 6 PM Pacific
-
-
-def current_slot(now=None):
-    """GitHub's scheduler often starts runs late (sometimes ~1 hour), so the workflow
-    runs every hour. A run picks the next slot starting within 2 hours (made early,
-    then published exactly on time), or a slot that was missed less than 1 hour ago."""
-    now = now or dt.datetime.now(TZ)
-    upcoming, late = None, None
-    for name, hour in SLOTS.items():
-        target = now.replace(hour=hour, minute=0, second=0, microsecond=0)
-        mins = (target - now).total_seconds() / 60
-        if 0 <= mins <= 120:
-            upcoming = upcoming or name
-        elif -60 <= mins < 0:
-            late = name
-    return upcoming or late
-
-
 # ---------------------------------------------------------------- main
 def make_post(client, day, season, posts, slot=None, force_pose=None):
     holiday = upcoming_holiday(day) if season == season_for(day) else None
@@ -971,18 +952,35 @@ def main():
         print(f"Mode '{mode}': nothing to make (safety default).")
         return
     force = os.getenv("FORCE_SEASON", "").strip().lower()
-    today = dt.datetime.now(TZ).date()
+    now = dt.datetime.now(TZ)
+    today = now.date()
     posts = load_posts()
-    client = None if MOCK else openai_client()
+    last_run = ROOT / ".last_run.json"
+    last_run.unlink(missing_ok=True)
 
     slot = None
     if mode == "slot":
-        slot = current_slot()
+        today_by_slot = {p["slot"]: p for p in posts
+                         if p.get("date") == today.isoformat() and p.get("slot")
+                         and not p.get("test")}
+        for candidate in eligible_slots(now):
+            existing = today_by_slot.get(candidate)
+            if existing and not eligible_destinations(existing):
+                print(f"SKIPPED slot={candidate} post={existing['id']}: no eligible destinations "
+                      "(published, disabled or awaiting review).")
+                continue
+            slot = candidate
+            target = slot_time(today, slot)
+            print(f"SCHEDULE slot={slot} target={target.isoformat()} checked_at={now.isoformat()}")
+            if existing:
+                last_run.write_text(json.dumps({"ids": [existing["id"]], "slot": slot,
+                                                "publish_at": target.isoformat()}))
+                print(f"READY slot={slot} post={existing['id']}: reusing the gallery image.")
+                return
+            break
         if not slot:
-            print("Not near 9 AM or 6 PM Pacific - nothing to do.")
-            return
-        if any(p.get("date") == today.isoformat() and p.get("slot") == slot for p in posts):
-            print(f"The {slot} post for today already exists - nothing to do.")
+            print(f"SKIPPED generation at {now.isoformat()}: no eligible Pacific slot "
+                  "(9 AM, 12 PM, 6 PM).")
             return
 
     if mode in ("one", "test", "samples"):
@@ -991,21 +989,6 @@ def main():
         if len(manual_today) + need > MANUAL_DAILY_LIMIT and mode == "one":
             msg = f"Manual limit reached ({len(manual_today)} made today, max {MANUAL_DAILY_LIMIT}). Try tomorrow."
             print(msg); write_status(False, "Safety stop: " + msg); sys.exit(1)
-
-    if mode == "slot":
-        cutoff = dt.datetime.now(TZ) - dt.timedelta(hours=24)
-        waiting = [p for p in posts if not p.get("test") and p.get("slot")
-                   and (not p.get("instagram") or p["instagram"].get("error"))
-                   and dt.datetime.fromisoformat(p["created"]) > cutoff]
-        if waiting:
-            p = waiting[-1]
-            print(f"Re-using unposted image {p['id']} instead of paying for a new one.")
-            p["slot"] = slot
-            p["date"] = today.isoformat()
-            save_posts(posts)
-            (ROOT / ".last_run.json").write_text(json.dumps({"ids": [p["id"]], "slot": slot}))
-            write_status(True, "Re-used an unposted image (no new cost).")
-            return
 
     if mode == "one" and posts:
         try:
@@ -1034,6 +1017,7 @@ def main():
     new_ids = []
     failed_poses = []
     try:
+        client = None if MOCK or not jobs else openai_client()
         for day, season in jobs:
             if mode == "test-poses":
                 pose_now = new_poses[len(new_ids) + len(failed_poses)]
@@ -1054,9 +1038,12 @@ def main():
             new_ids.append(post["id"])
             save_posts(posts)
             made += 1
-        (ROOT / ".last_run.json").write_text(json.dumps({"ids": new_ids, "slot": slot}))
+        run = {"ids": new_ids, "slot": slot}
+        if slot:
+            run["publish_at"] = target.isoformat()
+        last_run.write_text(json.dumps(run))
         write_status(True, f"Made {made} new post(s)." + (f" Poses that failed: {', '.join(failed_poses)}" if failed_poses else ""))
-        print(f"Done: {made} post(s).")
+        print(f"READY generation: {made} post(s), slot={slot or 'manual'}.")
     except BudgetStop as e:
         save_posts(posts)
         write_status(False, f"Safety stop: {e}")
