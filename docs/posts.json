@@ -5452,5 +5452,53 @@
       "posted": "2026-12-05T18:00:35-08:00",
       "story_id": "2432527377578535"
     }
+  },
+  {
+    "id": "2026-12-06-winter-144456-4fce3",
+    "date": "2026-12-06",
+    "created": "2026-12-06T14:44:56-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Pearl Merlot Ombre",
+    "palette": [
+      "Deep Wine Merlot",
+      "Champagne Glaze Gold",
+      "Pearl Sheer Frost",
+      "Silver Crystal Accent"
+    ],
+    "palette_text": "Deep Wine Merlot, Champagne Glaze Gold, Pearl Sheer Frost, Silver Crystal Accent",
+    "technique": "soft ombre",
+    "background": "deep emerald velvet",
+    "image": "posts/2026-12-06-winter-144456-4fce3.jpg",
+    "feed_image": "posts/2026-12-06-winter-144456-4fce3-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Deep wine tips melt into a pearly sheer-jelly base with a champagne-gold halo — luxe winter ombré.\nSilver crystal snowflakes and a velvet-frost band make this a seasonal Modesto manicure inspiration ✨\nBook at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich texture draws you in most — the velvet-matte band or the sheer jelly glow?\n\nHi and welcome if you're new here! What's the last nail color you fell in love with?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#DeepWineOmbre",
+      "#SheerJellyNails",
+      "#LongSquareNails"
+    ],
+    "full_caption": "Deep wine tips melt into a pearly sheer-jelly base with a champagne-gold halo — luxe winter ombré.\nSilver crystal snowflakes and a velvet-frost band make this a seasonal Modesto manicure inspiration ✨\nBook at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich texture draws you in most — the velvet-matte band or the sheer jelly glow?\n\nHi and welcome if you're new here! What's the last nail color you fell in love with?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #DeepWineOmbre #SheerJellyNails #LongSquareNails",
+    "alt_text": "One medium-toned hand seen from the back with long coffin-shaped nails in a sheer pink-to-burgundy ombré and silver glitter accents, a silver snowflake on the ring finger; hand rests over dark green velvet fabric. AI-generated image.",
+    "question": "Which texture draws you in most — the velvet-matte band or the sheer jelly glow?",
+    "welcome": "Hi and welcome if you're new here! What's the last nail color you fell in love with?",
+    "seo_phrase": "Modesto manicure",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "square",
+    "skin": "light tan",
+    "finish": "sheer jelly",
+    "color_focus": "deep wine, champagne gold and pearl",
+    "design": "One visible hand with light-tan skin, fingers slightly curled and resting on deep emerald velvet. Long square nails done in a sheer-jelly soft ombre: a luminous pearly base that gently melts into deep wine merlot at the tips. Thumb, index and middle carry a whisper of champagne-gold microglitter blended where the merlot deepens for a warm halo. The ring finger is the accent: pearly-to-merlot ombré with a delicate hand-painted silver crystal snowflake centered near the tip, ringed with tiny silver microbeads and a faint champagne shimmer beneath. Pinky features a narrow velvet-effect band of muted wine across the center with frosted pearl at the cuticle for texture contrast. Overall finish is translucent jelly shine with scattered frost speckle and micro-silver flakes for a frosty, luxe glow.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 8/10 - none",
+    "pose": "05-draped-over-edge",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand draped over the top edge of a smooth natural object, seen from the back, fingers hanging down over the edge toward the camera with the nails pointing down, thumb partly visible at the side; light neutral background. NAILS: long square nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with silver accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Deep Wine Merlot, Champagne Glaze Gold, Pearl Sheer Frost, Silver Crystal Accent. Design: One visible hand with light-tan skin, fingers slightly curled and resting on deep emerald velvet. Long square nails done in a sheer-jelly soft ombre: a luminous pearly base that gently melts into deep wine merlot at the tips. Thumb, index and middle carry a whisper of champagne-gold microglitter blended where the merlot deepens for a warm halo. The ring finger is the accent: pearly-to-merlot ombré with a delicate hand-painted silver crystal snowflake centered near the tip, ringed with tiny silver microbeads and a faint champagne shimmer beneath. Pinky features a narrow velvet-effect band of muted wine across the center with frosted pearl at the cuticle for texture contrast. Overall finish is translucent jelly shine with scattered frost speckle and micro-silver flakes for a frosty, luxe glow. Technique emphasis: soft ombre. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
