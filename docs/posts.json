@@ -5395,5 +5395,53 @@
       "posted": "2026-12-05T11:44:48-08:00",
       "story_id": "1641738997010988"
     }
+  },
+  {
+    "id": "2026-12-05-winter-173653-16239",
+    "date": "2026-12-05",
+    "created": "2026-12-05T17:36:53-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Icy Pearl Shimmer",
+    "palette": [
+      "Icy Glacier Blue",
+      "Glazed Pearl White",
+      "Rose Gold Metallic",
+      "Arctic Silver Microglitter"
+    ],
+    "palette_text": "Icy Glacier Blue, Glazed Pearl White, Rose Gold Metallic, Arctic Silver Microglitter",
+    "technique": "velvet cat-eye shimmer",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-05-winter-173653-16239.jpg",
+    "feed_image": "posts/2026-12-05-winter-173653-16239-feed.jpg",
+    "slot": "evening",
+    "instagram": null,
+    "caption": "Glazed-pearl bases with icy velvet cat-eye and rose‑gold snowflake accents — winter shimmer reimagined. ❄️\nLong soft-stiletto, silky light-play and crystalline frost for every evening out.\nSearching for luxury nails in Modesto? This one's seasonal inspo.\nBook at Venetian Nail Spa (link in bio).\n\nWhich part of the shimmer catches your eye most — the diagonal cat-eye or the pearly glaze?\n\nNew to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoCA",
+      "#VelvetCatEye",
+      "#SoftStiletto",
+      "#GlazedPearlWinter"
+    ],
+    "full_caption": "Glazed-pearl bases with icy velvet cat-eye and rose‑gold snowflake accents — winter shimmer reimagined. ❄️\nLong soft-stiletto, silky light-play and crystalline frost for every evening out.\nSearching for luxury nails in Modesto? This one's seasonal inspo.\nBook at Venetian Nail Spa (link in bio).\n\nWhich part of the shimmer catches your eye most — the diagonal cat-eye or the pearly glaze?\n\nNew to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoCA #VelvetCatEye #SoftStiletto #GlazedPearlWinter",
+    "alt_text": "One hand with fair skin and long almond nails painted pearlescent white with rose-gold chrome tips and a small snowflake accent on one nail; three gold rings on the fingers, resting on a white faux-fur background. AI-generated image.",
+    "question": "Which part of the shimmer catches your eye most — the diagonal cat-eye or the pearly glaze?",
+    "welcome": "New to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?",
+    "seo_phrase": "luxury nails in Modesto",
+    "style": "luxe",
+    "skin_step": "white",
+    "length": "long",
+    "shape": "soft stiletto",
+    "skin": "fair white",
+    "finish": "glazed pearl",
+    "color_focus": null,
+    "design": "One visible hand (fair white skin) posed on a white faux fur throw; long soft-stiletto nails all built on a glazed-pearl white base. Velvet cat-eye shimmer in Icy Glacier Blue catches light across the thumb, index and middle as a silky diagonal flash. Ring finger is the accent: a full-length, deeper icy-blue velvet cat-eye panel with a hand-painted rose-gold snowflake at center, set with a single clear crystal and tiny frosted micro-sparkle. Pinky features a pearl-to-ice ombré with a delicate rose-gold crescent at the cuticle and a dusting of arctic silver microglitter on the tip. Finished with a high-gloss glazed-pearl sheen and small crystal highlights for a luxe, frosted winter effect; rose-gold metal detail ties the set together.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 9/10 - No issues detected.",
+    "pose": "04-flat-on-knee",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long soft stiletto nails, perfectly manicured, clean cuticles, flawless glazed pearl gel finish, with rose gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Icy Glacier Blue, Glazed Pearl White, Rose Gold Metallic, Arctic Silver Microglitter. Design: One visible hand (fair white skin) posed on a white faux fur throw; long soft-stiletto nails all built on a glazed-pearl white base. Velvet cat-eye shimmer in Icy Glacier Blue catches light across the thumb, index and middle as a silky diagonal flash. Ring finger is the accent: a full-length, deeper icy-blue velvet cat-eye panel with a hand-painted rose-gold snowflake at center, set with a single clear crystal and tiny frosted micro-sparkle. Pinky features a pearl-to-ice ombré with a delicate rose-gold crescent at the cuticle and a dusting of arctic silver microglitter on the tip. Finished with a high-gloss glazed-pearl sheen and small crystal highlights for a luxe, frosted winter effect; rose-gold metal detail ties the set together. Technique emphasis: velvet cat-eye shimmer. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, fair white skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
