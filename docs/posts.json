@@ -5623,5 +5623,53 @@
       "posted": "2026-12-07T20:58:21-08:00",
       "story_id": "1553239016634525"
     }
+  },
+  {
+    "id": "2026-12-08-winter-083138-2abb7",
+    "date": "2026-12-08",
+    "created": "2026-12-08T08:31:38-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Milky Gold Winter French",
+    "palette": [
+      "Warm Milk-Pink (sheer)",
+      "Soft Milky White (classic tip)",
+      "22K Gold Leaf Fleck",
+      "Pearl Sheen High-Gloss Topcoat"
+    ],
+    "palette_text": "Warm Milk-Pink (sheer), Soft Milky White (classic tip), 22K Gold Leaf Fleck, Pearl Sheen High-Gloss Topcoat",
+    "technique": "classic French tip with a delicate design accent",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-08-winter-083138-2abb7.jpg",
+    "feed_image": "posts/2026-12-08-winter-083138-2abb7-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Timeless winter French—sheer milk-pink and creamy milky-white tips with a whisper of gold.\nA single 22K gold foil fleck on the ring finger gives a modern, luxe twist ✨\nLooking for Modesto nail designs that feel classic with seasonal shine? Book at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat outfit would you pair this classic French with?\n\nNew here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#ClassicFrench",
+      "#LongOvalNails",
+      "#WinterManicure"
+    ],
+    "full_caption": "Timeless winter French—sheer milk-pink and creamy milky-white tips with a whisper of gold.\nA single 22K gold foil fleck on the ring finger gives a modern, luxe twist ✨\nLooking for Modesto nail designs that feel classic with seasonal shine? Book at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat outfit would you pair this classic French with?\n\nNew here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #ClassicFrench #LongOvalNails #WinterManicure",
+    "alt_text": "A single dark brown left hand shown from the back with medium-length almond nails in a nude base and white French tips, small gold flakes on the ring nail, a thin gold ring on the ring finger, resting on white faux fur. AI-generated image.",
+    "question": "What outfit would you pair this classic French with?",
+    "welcome": "New here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?",
+    "seo_phrase": "Modesto nail designs",
+    "style": "french",
+    "skin_step": "black",
+    "length": "long",
+    "shape": "oval",
+    "skin": "deep dark brown, a Black woman's",
+    "finish": "high-gloss",
+    "color_focus": null,
+    "design": "One visible hand of a Black woman with deep dark brown skin, fingers gently fanned and resting on a white faux fur throw. Long oval nails, classic French: a sheer warm milk-pink base with crisp soft milky white smile-line tips on every finger, high-gloss finish. The ring finger is the accent — a tiny, delicate scatter of 22K gold foil fleck placed just above the smile line so it catches light as the hand moves. Overall look is refined, luminous and winter-ready, with a subtle pearl sheen over the nail bed for extra soft glow.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 9/10 - none",
+    "pose": "01-curled-over-fabric",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single left hand seen from the back, entering from the right side of the frame, fingers pointing to the left and gently curled, resting on and lightly holding a fold of soft fabric. The index finger is on top, then middle, ring and pinky stacked diagonally below it, each slightly lower and more curled, softly separated so all four nails are fully visible. The thumb is tucked behind the fabric and not visible. Camera slightly above, close crop from the knuckles to the nail tips, hand centered. A thin dainty gold band on the ring finger. NAILS: a CLASSIC FRENCH TIP set on oval nails: sheer natural pink/nude base on every nail with a crisp, clean, evenly curved tip line (soft milky white tips). Add a small, delicate design accent on only one or two nails (a delicate gold foil fleck); the rest stay clean classic French. Flawless high-gloss gel finish, clean cuticles. Elegant, timeless and understated - no heavy chrome, no big crystals, no busy patterns. Color palette: Warm Milk-Pink (sheer), Soft Milky White (classic tip), 22K Gold Leaf Fleck, Pearl Sheen High-Gloss Topcoat. Design: One visible hand of a Black woman with deep dark brown skin, fingers gently fanned and resting on a white faux fur throw. Long oval nails, classic French: a sheer warm milk-pink base with crisp soft milky white smile-line tips on every finger, high-gloss finish. The ring finger is the accent — a tiny, delicate scatter of 22K gold foil fleck placed just above the smile line so it catches light as the hand moves. Overall look is refined, luminous and winter-ready, with a subtle pearl sheen over the nail bed for extra soft glow. Technique emphasis: classic French tip with a delicate design accent. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, deep dark brown, a Black woman's skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
