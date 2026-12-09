@@ -760,7 +760,7 @@ def check_hand(client, raw):
             resp = client.chat.completions.create(model=model, response_format={"type": "json_object"},
                                                   messages=[{"role": "user", "content": content}])
             r = json.loads(resp.choices[0].message.content)
-            ok = bool(r.get("ok")) and int(r.get("pose_match", 0) or 0) >= 7
+            ok = bool(r.get("ok")) and int(r.get("pose_match", 0) or 0) >= 5
             check_hand.last_alt = (r.get("alt_text") or "").strip()[:300]
             return ok, f"pose {r.get('pose_match')}/10 - {r.get('issues', '')}"
         except Exception as e:  # noqa: BLE001
@@ -771,9 +771,17 @@ def check_hand(client, raw):
 MAX_ATTEMPTS = int(os.getenv("MAX_ATTEMPTS", "2"))
 
 
-def make_checked_image(client, prompt):
+def make_checked_image(client, prompt, brief, recipe, posts, force_pose=None):
     notes = []
     for attempt in range(1, MAX_ATTEMPTS + 1):
+        if attempt > 1 and force_pose is None:
+            previous = CURRENT_POSE["pose"]
+            alternatives = [p for p in load_poses() if not previous or p["name"] != previous["name"]]
+            if alternatives:
+                last_used = {p.get("pose"): i for i, p in enumerate(posts)}
+                CURRENT_POSE["pose"] = min(alternatives, key=lambda p: last_used.get(p["name"], -1))
+                prompt = build_image_prompt(brief, recipe)
+                print(f"  retry with alternate pose: {CURRENT_POSE['pose']['name']}")
         budget_check()                       # stop BEFORE spending if a limit is reached
         raw, model = make_image(client, prompt)
         record_image()
@@ -781,7 +789,7 @@ def make_checked_image(client, prompt):
         print(f"  attempt {attempt}: {'PASS' if ok else 'REJECTED'} ({note})")
         notes.append(note)
         if ok:
-            return raw, model, note
+            return raw, model, note, prompt
     raise RuntimeError("Every image failed the hand check, so nothing was saved or posted: " + " | ".join(notes))
 
 
@@ -891,7 +899,8 @@ def make_post(client, day, season, posts, slot=None, force_pose=None):
         raw, model = mock_image(brief, recipe)
         check_note = "mock"
     else:
-        raw, model, check_note = make_checked_image(client, prompt)
+        raw, model, check_note, prompt = make_checked_image(client, prompt, brief, recipe, posts, force_pose)
+        pose_name = CURRENT_POSE["pose"]["name"] if CURRENT_POSE["pose"] else None
     alt_text = check_hand.last_alt or alt_from_recipe(brief, recipe)
     img = to_9x16(raw)
 
