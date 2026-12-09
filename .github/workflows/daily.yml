@@ -3,8 +3,7 @@ name: Nail Posts (9 AM + 12 PM + 6 PM)
 on:
   schedule:
     # Off-hour checks allow preparation and same-day recovery after delayed or dropped runs.
-    - cron: "7,37 8-23 * * *"
-      timezone: "America/Los_Angeles"
+    - cron: "7,37 * * * *"
   push:
     paths: ["triggers/**"]   # lets Claude start runs: run-samples.txt = 4 samples, post-now.txt = 1 post to Instagram
   workflow_dispatch:
