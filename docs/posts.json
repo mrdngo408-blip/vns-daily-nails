@@ -5680,5 +5680,53 @@
       "posted": "2026-12-08T09:00:34-08:00",
       "story_id": "1377692634335792"
     }
+  },
+  {
+    "id": "2026-12-08-winter-212042-7ca32",
+    "date": "2026-12-08",
+    "created": "2026-12-08T21:20:42-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Midnight Snow Coffins",
+    "palette": [
+      "Midnight Navy",
+      "Icy Glacier Blue",
+      "Pearl Frost White",
+      "Antique Gold"
+    ],
+    "palette_text": "Midnight Navy, Icy Glacier Blue, Pearl Frost White, Antique Gold",
+    "technique": "aura airbrush glow",
+    "background": "deep emerald velvet",
+    "image": "posts/2026-12-08-winter-212042-7ca32.jpg",
+    "feed_image": "posts/2026-12-08-winter-212042-7ca32-feed.jpg",
+    "slot": null,
+    "instagram": null,
+    "caption": "Midnight navy meets icy glacier with pearl-frost tips — a velvet cat-eye set with an aura airbrush glow ❄️\nDelicate gold-wire snowflake on the ring adds a refined winter accent.\nFind this winter inspiration at your neighborhood nail spa on McHenry Ave. Book at Venetian Nail Spa — link in bio or call 209-408-8597.\n\nWhich part of this set would you try first — the aura glow, the frosted tips, or the gold-wire snowflake?\n\nWelcome to all our new friends! What's your dream nail set?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#VelvetCatEye",
+      "#CoffinNails",
+      "#WinterLuxe"
+    ],
+    "full_caption": "Midnight navy meets icy glacier with pearl-frost tips — a velvet cat-eye set with an aura airbrush glow ❄️\nDelicate gold-wire snowflake on the ring adds a refined winter accent.\nFind this winter inspiration at your neighborhood nail spa on McHenry Ave. Book at Venetian Nail Spa — link in bio or call 209-408-8597.\n\nWhich part of this set would you try first — the aura glow, the frosted tips, or the gold-wire snowflake?\n\nWelcome to all our new friends! What's your dream nail set?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #VelvetCatEye #CoffinNails #WinterLuxe",
+    "alt_text": "One hand with light-medium skin and long stiletto-shaped nails; blue metallic gradient nails with white tips and a white ring-finger nail decorated with a gold snowflake; two gold rings and a dark green velvet background. AI-generated image.",
+    "question": "Which part of this set would you try first — the aura glow, the frosted tips, or the gold-wire snowflake?",
+    "welcome": "Welcome to all our new friends! What's your dream nail set?",
+    "seo_phrase": "nail spa on McHenry Ave",
+    "style": "luxe",
+    "skin_step": "white",
+    "length": "long",
+    "shape": "coffin",
+    "skin": "fair white",
+    "finish": "velvet cat-eye",
+    "color_focus": null,
+    "design": "One visible hand (fair white skin), fingers elegantly curved, fingertips resting on deep emerald velvet. Long coffin nails unite in a luxe velvet cat-eye sheen: main field is a deep midnight navy with an aura airbrush glow that shifts to icy glacier blue across the nail diagonally. Tips melt into a soft pearl frost white gradient with a barely-there frost blur. Thin antique-gold micro-line crescent hugs the cuticle on the middle and index for a luxe metallic whisper. Ring finger is a luminous pearl-frost canvas with a delicate gold-wire snowflake at center, set with tiny clear crystals and a soft halo aura glow. Overall finish: plush velvet cat-eye with subtle multidirectional shimmer and a gentle, frosted winter glow.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 10/10 - none",
+    "pose": "03-curled-claw-denim",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand with the fingers loosely curled toward the camera, seen from the back of the fingers, nails pointing to the right and stacked one above another like steps, fingertips resting near the frayed edge of fabric; two gold rings on the fingers; warm, softly blurred background. NAILS: long coffin nails, perfectly manicured, clean cuticles, flawless velvet cat-eye gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Midnight Navy, Icy Glacier Blue, Pearl Frost White, Antique Gold. Design: One visible hand (fair white skin), fingers elegantly curved, fingertips resting on deep emerald velvet. Long coffin nails unite in a luxe velvet cat-eye sheen: main field is a deep midnight navy with an aura airbrush glow that shifts to icy glacier blue across the nail diagonally. Tips melt into a soft pearl frost white gradient with a barely-there frost blur. Thin antique-gold micro-line crescent hugs the cuticle on the middle and index for a luxe metallic whisper. Ring finger is a luminous pearl-frost canvas with a delicate gold-wire snowflake at center, set with tiny clear crystals and a soft halo aura glow. Overall finish: plush velvet cat-eye with subtle multidirectional shimmer and a gentle, frosted winter glow. Technique emphasis: aura airbrush glow. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, fair white skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
