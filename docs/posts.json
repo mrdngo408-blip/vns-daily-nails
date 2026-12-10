@@ -5908,5 +5908,53 @@
       "posted": "2026-12-10T12:09:27-08:00",
       "story_id": "3043548845982856"
     }
+  },
+  {
+    "id": "2026-12-10-winter-122415-a54ff",
+    "date": "2026-12-10",
+    "created": "2026-12-10T12:24:15-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Arctic Gild Brushwork",
+    "palette": [
+      "Glacial Steel Blue",
+      "Pearl Frost White",
+      "Champagne Gold",
+      "Crystal Silver"
+    ],
+    "palette_text": "Glacial Steel Blue, Pearl Frost White, Champagne Gold, Crystal Silver",
+    "technique": "abstract painterly brush strokes",
+    "background": "deep emerald velvet",
+    "image": "posts/2026-12-10-winter-122415-a54ff.jpg",
+    "feed_image": "posts/2026-12-10-winter-122415-a54ff-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "A winter-forward luxe mani — mirror chrome blues and pearly white, brushed with champagne-gold strokes for warm contrast ❄️\nPainterly, abstract brushwork with a crystal snowflake accent — this season's inspiration.\nFind us as a premier nail salon in Modesto — book at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nTailored coat or silk dress — which would you pair this icy-gilded mani with?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#MirrorChrome",
+      "#SoftStiletto",
+      "#WinterNails"
+    ],
+    "full_caption": "A winter-forward luxe mani — mirror chrome blues and pearly white, brushed with champagne-gold strokes for warm contrast ❄️\nPainterly, abstract brushwork with a crystal snowflake accent — this season's inspiration.\nFind us as a premier nail salon in Modesto — book at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nTailored coat or silk dress — which would you pair this icy-gilded mani with?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #MirrorChrome #SoftStiletto #WinterNails",
+    "alt_text": "One dark-skinned hand shown from the back with long pointed chrome-silver nails featuring gold swirls, small rhinestones and a gold snowflake accent, resting on dark green velvet fabric. AI-generated image.",
+    "question": "Tailored coat or silk dress — which would you pair this icy-gilded mani with?",
+    "welcome": "New here? Welcome to Venetian Nail Spa! What nail style are you loving lately?",
+    "seo_phrase": "nail salon in Modesto",
+    "style": "luxe",
+    "skin_step": "black",
+    "length": "long",
+    "shape": "soft stiletto",
+    "skin": "deep dark brown, a Black woman's",
+    "finish": "mirror chrome",
+    "color_focus": null,
+    "design": "One visible hand (deep dark brown skin of a Black woman) presented palm-up with fingers slightly lifted as if cradling a silk ribbon, resting on deep emerald velvet. Long soft-stiletto nails, all built in high-shine mirror chrome: base layers alternate between Glacial Steel Blue chrome and Pearl Frost White chrome. Overlaid across each nail are bold, abstract painterly brush strokes — sweeping diagonal oil-like swaths of pearl white and champagne-gold metallic, with thin Crystal Silver streaks for icy flash. Ring finger is the accent: a hand-painted, filigree champagne-gold snowflake at the center with a cluster of tiny clear crystals and a whisper of frosted matte halo around the design. Subtle velvet-frost effect is brushed into the cuticle zone of the middle finger for contrast, while tips remain brilliant mirror chrome for luxe, wintry depth.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 8/10 - none",
+    "pose": "05-draped-over-edge",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand draped over the top edge of a smooth natural object, seen from the back, fingers hanging down over the edge toward the camera with the nails pointing down, thumb partly visible at the side; light neutral background. NAILS: long soft stiletto nails, perfectly manicured, clean cuticles, flawless mirror chrome gel finish, with champagne gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Glacial Steel Blue, Pearl Frost White, Champagne Gold, Crystal Silver. Design: One visible hand (deep dark brown skin of a Black woman) presented palm-up with fingers slightly lifted as if cradling a silk ribbon, resting on deep emerald velvet. Long soft-stiletto nails, all built in high-shine mirror chrome: base layers alternate between Glacial Steel Blue chrome and Pearl Frost White chrome. Overlaid across each nail are bold, abstract painterly brush strokes — sweeping diagonal oil-like swaths of pearl white and champagne-gold metallic, with thin Crystal Silver streaks for icy flash. Ring finger is the accent: a hand-painted, filigree champagne-gold snowflake at the center with a cluster of tiny clear crystals and a whisper of frosted matte halo around the design. Subtle velvet-frost effect is brushed into the cuticle zone of the middle finger for contrast, while tips remain brilliant mirror chrome for luxe, wintry depth. Technique emphasis: abstract painterly brush strokes. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, deep dark brown, a Black woman's skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
