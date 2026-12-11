@@ -7,7 +7,7 @@ Results go to docs/posts/ and docs/posts.json (shown on the gallery page).
 
 Environment variables:
   OPENAI_API_KEY   required (unless MOCK=1)
-  MODE             "slot" (scheduled: 9 AM / 12 PM / 6 PM Pacific), "one" (one post now),
+  MODE             "slot" (scheduled: 9 AM / 12 PM / 5 PM Pacific), "one" (one post now),
                    or "samples" (one post per season)
   FORCE_SEASON     optional: winter / spring / summer / fall
   IMAGE_QUALITY    optional: high (default) / medium / low
@@ -989,7 +989,7 @@ def main():
             break
         if not slot:
             print(f"SKIPPED generation at {now.isoformat()}: no eligible Pacific slot "
-                  "(9 AM, 12 PM, 6 PM).")
+                  "(9 AM, 12 PM, 5 PM).")
             return
 
     if mode in ("one", "test", "samples"):
