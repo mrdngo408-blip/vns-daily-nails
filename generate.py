@@ -716,19 +716,21 @@ def make_image(client, prompt):
     raise RuntimeError(f"Image generation failed on all models: {last}")
 
 
-HAND_CHECK = """You are a strict photo editor checking an AI-generated nail photo before it goes on Instagram.
-Image 1 is the POSE REFERENCE. Image 2 is the NEW photo to check.
-Reject the new photo (ok=false) if ANY of these are true:
-- more than one hand, or any extra/stray fingers or hand parts
-- any finger that is fused, duplicated, missing a segment, bent unnaturally, too long/short, or attached wrong
-- wrong number of nails, a nail on the wrong place, or a nail cut off by the frame
-- the HAND POSE clearly differs from the reference ({pose_desc})
-Judge the pose ONLY by hand orientation, finger arrangement/curl and camera angle. The nail design, nail colors,
-background, fabric, props, number of rings, skin tone and lighting are SUPPOSED to be different - never reject for those.
-- any visible text, logo or watermark
-Also write alt text for image 2 for people who are blind or have low vision: 1-2 plain sentences, under 250 characters,
-describing what is actually visible (one hand, skin tone, nail shape and length, the colors and design on the nails,
-any ring, the fabric/background). No hashtags, no emojis, no marketing words. End with "AI-generated image."
+HAND_CHECK = """You are a strict photo editor checking an AI-generated manicure photo before Instagram publication.
+Image 1 is an optional pose inspiration. Image 2 is the NEW photo to check.
+Judge image 2 independently for anatomical correctness and photographic quality.
+Reject (ok=false) for any of these actual defects in image 2:
+- more than one hand, extra or stray fingers or hand parts, or visibly missing fingers not explained by natural occlusion
+- fused, duplicated, malformed, unnaturally bent, disproportionate or incorrectly attached fingers
+- incorrect nail count for visible fingers, misplaced or distorted nails, or a nail cut off by the frame
+- blurry nails, serious visual artifacts, or poor photographic quality
+- visible text, logo or watermark
+Pose similarity to the reference ({pose_desc}) is informational ONLY. Score it separately as pose_match.
+Never reject a natural hand because its orientation, finger spacing, curl, stacking or camera angle differs from the reference.
+Never reject differences in fabric, background, props, rings, skin tone, lighting, nail design or colors.
+If the new photo has no actual defects listed above, return ok=true even if pose_match is low.
+In issues, report only actual defects; use "none" if accepted. Do not list reference differences as defects.
+Also write alt text for image 2: 1-2 plain sentences under 250 characters describing what is actually visible, including hand, skin tone, nail shape, length, colors, design and visible accessories/background. No hashtags, emojis or marketing words. End with "AI-generated image."
 Return ONLY JSON: {"ok": true/false, "pose_match": 1-10, "issues": "short description", "alt_text": "..."}"""
 
 
@@ -748,7 +750,7 @@ def alt_from_recipe(brief, recipe):
 
 
 def check_hand(client, raw):
-    """Vision check for anatomy + pose. Returns (ok, notes). If the checker itself fails, accept."""
+    """Vision check for anatomy and photo quality; pose score is informational. Returns (ok, notes). If the checker itself fails, accept."""
     pose = CURRENT_POSE["pose"]
     if not pose:
         return True, "no reference"
@@ -760,7 +762,7 @@ def check_hand(client, raw):
             resp = client.chat.completions.create(model=model, response_format={"type": "json_object"},
                                                   messages=[{"role": "user", "content": content}])
             r = json.loads(resp.choices[0].message.content)
-            ok = bool(r.get("ok")) and int(r.get("pose_match", 0) or 0) >= 5
+            ok = r.get("ok") is True
             check_hand.last_alt = (r.get("alt_text") or "").strip()[:300]
             return ok, f"pose {r.get('pose_match')}/10 - {r.get('issues', '')}"
         except Exception as e:  # noqa: BLE001
