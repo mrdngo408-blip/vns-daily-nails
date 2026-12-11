@@ -1,5 +1,5 @@
 {
   "ok": false,
-  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 3/10 - Hand pose differs: fingers are straightened rather than loosely curled; nails point upward rather than to the right; fingertips not resting near fabric edge; single hand but finger arrangement and orientation do not match",
-  "time": "2026-12-11 10:38 AM PT"
+  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 4/10 - Finger arrangement and curl differ; nails not stacked like steps; fingertips not resting near frayed fabric edge; background and fabric differ significantly; hand pose incorrect. | pose 4/10 - Hand pose differs: fingers p",
+  "time": "2026-12-11 11:24 AM PT"
 }
