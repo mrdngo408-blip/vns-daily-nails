@@ -1,5 +1,5 @@
 {
   "ok": false,
-  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 4/10 - Hand pose differs: fingers less curled and spread wider, nails do not stack like steps, fingertips not near fabric edge; visible fabric is different and fluffier | pose 4/10 - The hand pose differs from the reference; fin",
-  "time": "2026-12-11 12:25 PM PT"
+  "message": "Safety stop: Daily safety limit reached (8/8 images on 2026-12-11). No more images until tomorrow.",
+  "time": "2026-12-11 01:02 PM PT"
 }
