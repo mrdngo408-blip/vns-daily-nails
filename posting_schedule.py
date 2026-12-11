@@ -4,7 +4,7 @@ from datetime import datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
 PACIFIC = ZoneInfo("America/Los_Angeles")
-SLOT_HOURS = {"morning": 9, "noon": 12, "evening": 18}
+SLOT_HOURS = {"morning": 9, "noon": 12, "evening": 17}
 PREP_LEAD = timedelta(minutes=30)
 
 
