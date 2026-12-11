@@ -5965,5 +5965,53 @@
       "posted": "2026-12-10T12:25:01-08:00",
       "story_id": "1893646358299898"
     }
+  },
+  {
+    "id": "2026-12-10-winter-172450-b741d",
+    "date": "2026-12-10",
+    "created": "2026-12-10T17:24:50-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Sylvan Twilight Skittles",
+    "palette": [
+      "Glacier Blue Pearl",
+      "Porcelain Frost White",
+      "Deep Navy Ink",
+      "Rose-Gilded Bronze"
+    ],
+    "palette_text": "Glacier Blue Pearl, Porcelain Frost White, Deep Navy Ink, Rose-Gilded Bronze",
+    "technique": "mismatched skittle shades",
+    "background": "ivory chunky knit sweater",
+    "image": "posts/2026-12-10-winter-172450-b741d.jpg",
+    "feed_image": "posts/2026-12-10-winter-172450-b741d-feed.jpg",
+    "slot": null,
+    "instagram": null,
+    "caption": "Long square skittles for winter — glacier-blue pearl, porcelain frost, deep navy ink and rose-gilded bronze, soft-matte with glossy frost lines and crystal snowflakes. ❄️\nA luxe seasonal design inspiration you’ll reach for this cold-weather season.\nLooking for luxury nails in Modesto? Book at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nDo you prefer a single glossy accent nail or glossy details spread across the set?\n\nWelcome, new friends! What nail trend has caught your eye lately?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#WinterSkittles",
+      "#MatteWithGloss",
+      "#SquareNails"
+    ],
+    "full_caption": "Long square skittles for winter — glacier-blue pearl, porcelain frost, deep navy ink and rose-gilded bronze, soft-matte with glossy frost lines and crystal snowflakes. ❄️\nA luxe seasonal design inspiration you’ll reach for this cold-weather season.\nLooking for luxury nails in Modesto? Book at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nDo you prefer a single glossy accent nail or glossy details spread across the set?\n\nWelcome, new friends! What nail trend has caught your eye lately?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #WinterSkittles #MatteWithGloss #SquareNails",
+    "alt_text": "One hand with light skin tone shown from the back, four long square nails painted light blue, white, navy and marble with metallic accents; a gold ring with a deep red stone on one finger; hand resting on cream knit fabric. AI-generated image.",
+    "question": "Do you prefer a single glossy accent nail or glossy details spread across the set?",
+    "welcome": "Welcome, new friends! What nail trend has caught your eye lately?",
+    "seo_phrase": "luxury nails in Modesto",
+    "style": "luxe",
+    "skin_step": "white",
+    "length": "long",
+    "shape": "square",
+    "skin": "fair white",
+    "finish": "soft matte with glossy accents",
+    "color_focus": null,
+    "design": "One visible hand (fair white skin) rests on an ivory chunky knit sweater, fingers gently curved toward the camera to show long square nails as a coordinated skittle set. Thumb: Glacier Blue Pearl soft-matte base with a narrow glossy frost streak diagonally and a hairline rose-gilded bronze stripe near the cuticle. Index: Porcelain Frost White soft-matte with a small glossy translucent snowflake near the tip and a single micro crystal at its center. Middle: Deep Navy Ink soft-matte with a creamy glossy pearl-white crescent and a scatter of tiny rose-gilded bronze flakes toward the free edge. Ring (accent): Rose-Gilded Bronze soft-matte field with a glossy vertical band down the center and a delicate matte pearl snowflake outlined with a pinpoint crystal. Pinky: marbled Glacier Blue Pearl and Porcelain Frost White in soft-matte with fine glossy rose-gilded veins. Overall finish is soft matte with strategic glossy accents, subtle velvet-frost texture, and tiny crystal snow details for a luxe winter look.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 9/10 - No issues found.",
+    "pose": "07-resting-at-table",
+    "text_model": "gpt-5-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting on a soft knit fabric at a cozy table setting, seen from the back, fingers relaxed and gently curved, pointing down toward the lower left and slightly spread so all four nails are clearly visible; the thumb is hidden; a gold ring with a deep red stone on one finger and a thin gold band on another; warm candle-lit, softly blurred background. NAILS: long square nails, perfectly manicured, clean cuticles, flawless soft matte with glossy accents gel finish, with rose gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Glacier Blue Pearl, Porcelain Frost White, Deep Navy Ink, Rose-Gilded Bronze. Design: One visible hand (fair white skin) rests on an ivory chunky knit sweater, fingers gently curved toward the camera to show long square nails as a coordinated skittle set. Thumb: Glacier Blue Pearl soft-matte base with a narrow glossy frost streak diagonally and a hairline rose-gilded bronze stripe near the cuticle. Index: Porcelain Frost White soft-matte with a small glossy translucent snowflake near the tip and a single micro crystal at its center. Middle: Deep Navy Ink soft-matte with a creamy glossy pearl-white crescent and a scatter of tiny rose-gilded bronze flakes toward the free edge. Ring (accent): Rose-Gilded Bronze soft-matte field with a glossy vertical band down the center and a delicate matte pearl snowflake outlined with a pinpoint crystal. Pinky: marbled Glacier Blue Pearl and Porcelain Frost White in soft-matte with fine glossy rose-gilded veins. Overall finish is soft matte with strategic glossy accents, subtle velvet-frost texture, and tiny crystal snow details for a luxe winter look. Technique emphasis: mismatched skittle shades. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft ivory chunky knit sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, fair white skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
