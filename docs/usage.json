@@ -163,8 +163,8 @@
       "cost": 0.24
     },
     "2026-12-13": {
-      "images": 1,
-      "cost": 0.08
+      "images": 3,
+      "cost": 0.24
     }
   },
   "months": {
@@ -174,8 +174,8 @@
       "test_images": 11
     },
     "2026-12": {
-      "images": 35,
-      "cost": 2.8
+      "images": 37,
+      "cost": 2.96
     }
   },
   "note": "Nov 1 setup/testing estimated at 18 images",
