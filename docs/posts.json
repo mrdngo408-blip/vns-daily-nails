@@ -6610,7 +6610,10 @@
     "image": "posts/2026-12-15-winter-091912-04350.jpg",
     "feed_image": "posts/2026-12-15-winter-091912-04350-feed.jpg",
     "slot": "morning",
-    "instagram": null,
+    "instagram": {
+      "feed_id": "18175968301466834",
+      "posted": "2026-12-15T09:19:34-08:00"
+    },
     "caption": "Step into winter luxury with this emerald velvet chrome glow. The deep emerald mirror finish shines beautifully alongside rose gold cuffs and a frosted snowflake accent for pure seasonal elegance. Perfect inspiration for those who love a Modesto manicure that stands out with style and grace. Book your own luxe set at Venetian Nail Spa today (link in bio) or call 209-408-8597.\n\nWhat winter-inspired detail would you add to make this emerald set uniquely yours?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration",
     "hashtags": [
       "#VenetianNailSpaModesto",
@@ -6637,9 +6640,6 @@
     "pose": "04-flat-on-knee",
     "text_model": "gpt-4.1-mini",
     "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long ballerina coffin nails, perfectly manicured, clean cuticles, flawless mirror chrome gel finish, with rose gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: emerald green, rose gold, pearl white, frost silver. Design: Long ballerina coffin nails in a rich emerald green mirror chrome finish, each nail adorned with a delicate rose gold chrome cuff at the cuticle line. The ring finger features an accent design of a subtle pearl white base with a frosted silver snowflake accented by small crystal highlights, complementing the velvet emerald backdrop. The set exudes luxe winter elegance with a smooth mirror shine and chic metallic detailing. Technique emphasis: chrome cuff at the cuticle line. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
-    "quality": "medium",
-    "publication_pending": {
-      "instagram_feed": "2026-12-15T09:19:19-08:00"
-    }
+    "quality": "medium"
   }
 ]
