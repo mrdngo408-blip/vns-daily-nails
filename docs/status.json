@@ -1,5 +1,5 @@
 {
-  "ok": true,
-  "message": "Made 1 new post(s).",
-  "time": "2026-12-15 09:19 AM PT"
+  "ok": false,
+  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 6/10 - Index finger appears fused with middle finger, creating an unnatural joint; middle finger looks duplicated or malformed. | pose 7/10 - Visible text 'FABMOOD.COM' appears across the nails in image 1 but not in image 2, no ",
+  "time": "2026-12-15 01:22 PM PT"
 }
