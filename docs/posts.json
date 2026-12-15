@@ -6613,7 +6613,7 @@
     "instagram": {
       "feed_id": "18175968301466834",
       "posted": "2026-12-15T09:19:34-08:00",
-      "story_error": "Instagram API error 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with 17,978,965,290,188,628 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"ASYlKlLdBbz"
+      "story_id": "18235822873331708"
     },
     "caption": "Step into winter luxury with this emerald velvet chrome glow. The deep emerald mirror finish shines beautifully alongside rose gold cuffs and a frosted snowflake accent for pure seasonal elegance. Perfect inspiration for those who love a Modesto manicure that stands out with style and grace. Book your own luxe set at Venetian Nail Spa today (link in bio) or call 209-408-8597.\n\nWhat winter-inspired detail would you add to make this emerald set uniquely yours?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration",
     "hashtags": [
@@ -6646,9 +6646,6 @@
       "post_id": "271116699414616_122339948576240822",
       "posted": "2026-12-15T09:19:50-08:00",
       "story_id": "1475008518176815"
-    },
-    "publication_pending": {
-      "instagram_story": "2026-12-15T11:20:35-08:00"
     }
   }
 ]
