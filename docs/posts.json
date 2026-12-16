@@ -6761,5 +6761,53 @@
       "posted": "2026-12-15T18:26:08-08:00",
       "story_id": "1814758616306149"
     }
+  },
+  {
+    "id": "2026-12-16-winter-092042-b1d42",
+    "date": "2026-12-16",
+    "created": "2026-12-16T09:20:42-08:00",
+    "season": "winter",
+    "holiday": "Christmas (red, emerald, gold, festive sparkle)",
+    "title": "Velvet Wine Geometry",
+    "palette": [
+      "deep wine",
+      "champagne gold",
+      "pearl white",
+      "silver sparkle"
+    ],
+    "palette_text": "deep wine, champagne gold, pearl white, silver sparkle",
+    "technique": "gold wire-line geometric art",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-16-winter-092042-b1d42.jpg",
+    "feed_image": "posts/2026-12-16-winter-092042-b1d42-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Celebrate this season’s luxe vibe with velvet cat-eye nails in rich deep wine, illuminated by elegant gold wire-line geometric art and pearl white sparkle ❄️. This design glows against deep dark brown skin, perfect for winter’s cozy glamour. If you’ve been searching for Modesto nail designs that fuse fashion and festivity, this set will inspire your next holiday mani. Book your appointment at Venetian Nail Spa today! (Link in bio or call 209-408-8597)\n\nWhat’s your favorite winter detail to see in a luxurious mani like this?\n\nNew to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#VelvetCatEye",
+      "#WinterNails2026",
+      "#GeometricNailArt"
+    ],
+    "full_caption": "Celebrate this season’s luxe vibe with velvet cat-eye nails in rich deep wine, illuminated by elegant gold wire-line geometric art and pearl white sparkle ❄️. This design glows against deep dark brown skin, perfect for winter’s cozy glamour. If you’ve been searching for Modesto nail designs that fuse fashion and festivity, this set will inspire your next holiday mani. Book your appointment at Venetian Nail Spa today! (Link in bio or call 209-408-8597)\n\nWhat’s your favorite winter detail to see in a luxurious mani like this?\n\nNew to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #VelvetCatEye #WinterNails2026 #GeometricNailArt",
+    "alt_text": "A hand with dark skin tone showing long coffin-shaped nails. Four nails are metallic red with gold geometric line designs; the ring finger is white with silver glitter and gold lines. The background is white fluffy fabric. AI-generated image.",
+    "question": "What’s your favorite winter detail to see in a luxurious mani like this?",
+    "welcome": "New to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?",
+    "seo_phrase": "Modesto nail designs",
+    "style": "luxe",
+    "skin_step": "black",
+    "length": "long",
+    "shape": "coffin",
+    "skin": "deep dark brown, a Black woman's",
+    "finish": "velvet cat-eye",
+    "color_focus": "deep wine, champagne gold and pearl",
+    "design": "One visible hand with deep dark brown skin posed on a soft white faux fur throw. The long coffin-shaped nails feature a luxurious velvet cat-eye finish in deep wine on all nails. Each nail is detailed with delicate gold wire-line geometric patterns tracing fine angular shapes. The ring finger accent nail is pearl white with the same gold wire-line geometry and a scatter of tiny silver crystal snowflake accents near the cuticle, providing a sparkling frost effect that enhances the velvety warmth of the other nails.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 5/10 - none",
+    "pose": "05-draped-over-edge",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand draped over the top edge of a smooth natural object, seen from the back, fingers hanging down over the edge toward the camera with the nails pointing down, thumb partly visible at the side; light neutral background. NAILS: long coffin nails, perfectly manicured, clean cuticles, flawless velvet cat-eye gel finish, with silver accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: deep wine, champagne gold, pearl white, silver sparkle. Design: One visible hand with deep dark brown skin posed on a soft white faux fur throw. The long coffin-shaped nails feature a luxurious velvet cat-eye finish in deep wine on all nails. Each nail is detailed with delicate gold wire-line geometric patterns tracing fine angular shapes. The ring finger accent nail is pearl white with the same gold wire-line geometry and a scatter of tiny silver crystal snowflake accents near the cuticle, providing a sparkling frost effect that enhances the velvety warmth of the other nails. Technique emphasis: gold wire-line geometric art. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Subtle elegant nod to Christmas (red, emerald, gold, festive sparkle). Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, deep dark brown, a Black woman's skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
