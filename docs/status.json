@@ -1,5 +1,5 @@
 {
-  "ok": true,
-  "message": "Made 1 new post(s).",
-  "time": "2026-12-16 11:53 AM PT"
+  "ok": false,
+  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 4/10 - The index finger has an extra finger attached at an unnatural angle near the tip, causing malformed appearance. | pose 4/10 - index finger nail appears cut off by the frame",
+  "time": "2026-12-16 05:24 PM PT"
 }
