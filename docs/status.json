@@ -1,5 +1,5 @@
 {
-  "ok": false,
-  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 3/10 - extra sixth finger visible between middle and ring fingers | pose 6/10 - The thumbnail is cut off by the frame.",
-  "time": "2026-12-17 09:19 AM PT"
+  "ok": true,
+  "message": "Made 1 new post(s).",
+  "time": "2026-12-17 10:24 AM PT"
 }
