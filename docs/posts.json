@@ -6951,7 +6951,10 @@
     "image": "posts/2026-12-17-winter-102423-4d4cb.jpg",
     "feed_image": "posts/2026-12-17-winter-102423-4d4cb-feed.jpg",
     "slot": "morning",
-    "instagram": null,
+    "instagram": {
+      "feed_id": "18128530567711335",
+      "posted": "2026-12-17T10:24:44-08:00"
+    },
     "caption": "Elevate this season with a timeless twist on the classic French manicure. Iced Champagne Elegance blends pearl white and crisp French tips with delicate champagne gold accents and sparkling silver crystal snowflakes ❄️. Perfect for holiday soirées or everyday sophistication, this look is your winter inspiration. Experience impeccable gel nails in Modesto by booking now at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich nail would you choose for a frosted snowflake accent in your next French mani?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration",
     "hashtags": [
       "#VenetianNailSpaModesto",
@@ -6978,9 +6981,6 @@
     "pose": "02-diagonal-on-knit",
     "text_model": "gpt-4.1-mini",
     "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand seen from the back at a steep diagonal, fingers relaxed and gently curved, pointing down toward the lower left, resting on a soft knit surface; four long nails in sharp focus stacked diagonally from top to bottom, the thumb softly out of focus at the top left; very shallow depth of field. NAILS: a CLASSIC FRENCH TIP set on almond nails: sheer natural pink/nude base on every nail with a crisp, clean, evenly curved tip line (double-line French with a thin champagne gold line under white tips). Add a small, delicate design accent on only one or two nails (fine hand-painted line art); the rest stay clean classic French. Flawless high-gloss gel finish, clean cuticles. Elegant, timeless and understated - no heavy chrome, no big crystals, no busy patterns. Color palette: pearl white, classic French white, champagne gold, silver crystal. Design: Long almond nails with a high-gloss finish and a sheer pearl white base. Each nail features a classic French tip consisting of a crisp, double-line white tip outlined underneath by a thin champagne gold metallic line. The ring finger showcases a delicate accent of fine hand-painted silver crystal line art inspired by snowflakes, adding a subtle wintry sparkle. The overall set harmonizes with a cozy charcoal cashmere sweater backdrop, giving a luxurious and elegant winter vibe. Technique emphasis: classic French tip with a delicate design accent. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, medium tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
-    "quality": "medium",
-    "publication_pending": {
-      "instagram_feed": "2026-12-17T10:24:28-08:00"
-    }
+    "quality": "medium"
   }
 ]
