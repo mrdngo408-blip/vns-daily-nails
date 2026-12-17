@@ -6988,5 +6988,53 @@
       "posted": "2026-12-17T10:25:08-08:00",
       "story_id": "1195270442907048"
     }
+  },
+  {
+    "id": "2026-12-17-winter-114203-20944",
+    "date": "2026-12-17",
+    "created": "2026-12-17T11:42:03-08:00",
+    "season": "winter",
+    "holiday": "Christmas (red, emerald, gold, festive sparkle)",
+    "title": "Frosted Velvet Chrome Ombre",
+    "palette": [
+      "emerald green",
+      "gold chrome",
+      "milky white",
+      "festive silver sparkle"
+    ],
+    "palette_text": "emerald green, gold chrome, milky white, festive silver sparkle",
+    "technique": "gradient that deepens finger by finger",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-17-winter-114203-20944.jpg",
+    "feed_image": "posts/2026-12-17-winter-114203-20944-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "This winter, embrace an elegant gradient from milky white to lush emerald with sparkling silver snowflake details and gilded crystal accents. A mirror chrome finish elevates every nail for a look that’s pure luxe and perfect for holiday celebrations. Inspired by the season’s frosty glamour, this long stiletto set is a flawless choice for a Central Valley nail salon experience. Book your appointment today at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat winter element would you blend into your next luxe mani?\n\nNew here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#CentralValleyNails",
+      "#WinterNailArt",
+      "#MirrorChromeNails",
+      "#StilettoNails"
+    ],
+    "full_caption": "This winter, embrace an elegant gradient from milky white to lush emerald with sparkling silver snowflake details and gilded crystal accents. A mirror chrome finish elevates every nail for a look that’s pure luxe and perfect for holiday celebrations. Inspired by the season’s frosty glamour, this long stiletto set is a flawless choice for a Central Valley nail salon experience. Book your appointment today at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat winter element would you blend into your next luxe mani?\n\nNew here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #CentralValleyNails #WinterNailArt #MirrorChromeNails #StilettoNails",
+    "alt_text": "A single dark-skinned hand held upright with the back facing the camera. Long, stiletto-shaped nails feature metallic silver, green, and a white snowflake design. The wrist is covered by a white ribbed sweater sleeve. The background is soft white fur. AI-generated image.",
+    "question": "What winter element would you blend into your next luxe mani?",
+    "welcome": "New here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?",
+    "seo_phrase": "Central Valley nail salon",
+    "style": "luxe",
+    "skin_step": "dark tan",
+    "length": "long",
+    "shape": "soft stiletto",
+    "skin": "dark tan, deep warm brown",
+    "finish": "mirror chrome",
+    "color_focus": null,
+    "design": "One visible hand with dark tan, deep warm brown skin posed on a white faux fur throw. Long soft stiletto nails feature a gradient that deepens finger by finger from milky white at the pinky to rich emerald green at the thumb, all finished in a mirror chrome glaze. The ring finger is an accent nail with a delicate frosted silver snowflake centered near the cuticle, accented by tiny gold crystal specks scattered tastefully across the nail surface. Subtle velvet texture overlays softly blend with the reflective chrome for a luxe tactile dimension.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 6/10 - none",
+    "pose": "06-upright-sleeve",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand held upright with the back of the hand facing the camera, fingers pointing straight up and gently spread, a ribbed sweater sleeve covering the wrist, two sparkly rings, soft warm side light against a dark background. NAILS: long soft stiletto nails, perfectly manicured, clean cuticles, flawless mirror chrome gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: emerald green, gold chrome, milky white, festive silver sparkle. Design: One visible hand with dark tan, deep warm brown skin posed on a white faux fur throw. Long soft stiletto nails feature a gradient that deepens finger by finger from milky white at the pinky to rich emerald green at the thumb, all finished in a mirror chrome glaze. The ring finger is an accent nail with a delicate frosted silver snowflake centered near the cuticle, accented by tiny gold crystal specks scattered tastefully across the nail surface. Subtle velvet texture overlays softly blend with the reflective chrome for a luxe tactile dimension. Technique emphasis: gradient that deepens finger by finger. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of Christmas (red, emerald, gold, festive sparkle); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
