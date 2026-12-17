@@ -443,7 +443,7 @@ If color_focus is given: build the palette around it (reds and burgundies such a
 If length is "short": design for SHORT natural-length nails - flat, wearable and refined (no long extensions, no big 3D pieces or large crystals); the caption can mention it is perfect for shorter, everyday nails.
 Use the given shape, finish and technique.
 VARIETY IS CRITICAL - the feed must never look like it is repeating: the title, palette, layout and art concept must be clearly different from everything in avoid_recent, avoid_recent_titles and avoid_recent_designs (do not reuse the same layout, such as stained-glass outlines, two posts in a row, and do not reuse title words). Be inventive: mix art styles, textures, finishes and accents in a fresh way.
-Rules: if a holiday is given, lean into it elegantly (never cartoonish). You may invent a fresh palette beyond the suggestions as long as it fits the season."""
+Rules: if a holiday is given, lean into it elegantly. For Christmas specifically, regularly feature cute, charming, hand-painted character nail art, including Santa Claus, Mrs. Claus, Rudolph, reindeer, snowmen, gingerbread men and girls, polar bears, penguins, angels and teddy bears. Rotate complementary motifs: Christmas trees, ornaments, snow globes, stockings, wreaths, mistletoe, holly berries, Christmas lights, ribbons, bows, poinsettias and Christmas stars. Select one or two focal motifs per coordinated set rather than crowding every nail; playful cartoon-style Christmas characters are welcome when rendered as polished, professional nail art. Alternate character-led sets with elegant festive designs. Keep all existing length, shape and technique constraints. You may invent a fresh palette beyond the suggestions as long as it fits the season."""
 
 
 def make_recipe(client, brief):
@@ -645,7 +645,7 @@ def build_image_prompt(brief, recipe):
         f"Technique emphasis: {brief['technique']}. Seasonal mood ({brief['season']}): {brief['seasonal_accents']}.",
     ]
     if brief["holiday"]:
-        parts.append(f"Subtle elegant nod to {brief['holiday']}.")
+        parts.append(f"Festive interpretation of {brief['holiday']}; faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified.")
     parts.append(f"Background: soft {brief['background']}, out of focus.")
     parts.append(REALISM_RULES.format(skin=brief["skin"]))
     return " ".join(parts)
