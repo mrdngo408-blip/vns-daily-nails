@@ -7045,5 +7045,53 @@
       "posted": "2026-12-17T12:00:36-08:00",
       "story_id": "1464117469166594"
     }
+  },
+  {
+    "id": "2026-12-17-winter-171944-5ddf4",
+    "date": "2026-12-17",
+    "created": "2026-12-17T17:19:44-08:00",
+    "season": "winter",
+    "holiday": "Christmas (red, emerald, gold, festive sparkle)",
+    "title": "Emerald Velvet Blooms",
+    "palette": [
+      "deep emerald velvet",
+      "soft matte black",
+      "champagne gold",
+      "crystal white"
+    ],
+    "palette_text": "deep emerald velvet, soft matte black, champagne gold, crystal white",
+    "technique": "encapsulated dried flowers",
+    "background": "deep emerald velvet",
+    "image": "posts/2026-12-17-winter-171944-5ddf4.jpg",
+    "feed_image": "posts/2026-12-17-winter-171944-5ddf4-feed.jpg",
+    "slot": "evening",
+    "instagram": null,
+    "caption": "Dive into luxe winter elegance with these deep emerald velvet nails. The soft matte finish contrasts beautifully with glossy black velvet accents and delicate champagne gold details, topped off with encapsulated dried flowers and crystal snowflakes for a festive sparkle. Perfectly capturing this season's mood for your next treat at our nail salon in Modesto. Ready to feel the velvet luxury? Book your appointment today (link in bio) or call 209-408-8597.\n\nWhich part of this velvet and bloom design feels most magical to you this season?\n\nWelcome to all our new friends! What's your dream nail set?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#EmeraldVelvetNails",
+      "#WinterLuxuryMani",
+      "#LongSquareNails"
+    ],
+    "full_caption": "Dive into luxe winter elegance with these deep emerald velvet nails. The soft matte finish contrasts beautifully with glossy black velvet accents and delicate champagne gold details, topped off with encapsulated dried flowers and crystal snowflakes for a festive sparkle. Perfectly capturing this season's mood for your next treat at our nail salon in Modesto. Ready to feel the velvet luxury? Book your appointment today (link in bio) or call 209-408-8597.\n\nWhich part of this velvet and bloom design feels most magical to you this season?\n\nWelcome to all our new friends! What's your dream nail set?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #EmeraldVelvetNails #WinterLuxuryMani #LongSquareNails",
+    "alt_text": "A dark-toned hand resting on a dark green fabric, with long matte green nails featuring black tips and gold star-shaped embellishments, and one accent nail with white floral design and gold detailing. The hand has three gold rings and a cream sweater cuff is visible. AI-generated image.",
+    "question": "Which part of this velvet and bloom design feels most magical to you this season?",
+    "welcome": "Welcome to all our new friends! What's your dream nail set?",
+    "seo_phrase": "nail salon in Modesto",
+    "style": "luxe",
+    "skin_step": "black",
+    "length": "long",
+    "shape": "square",
+    "skin": "deep dark brown, a Black woman's",
+    "finish": "soft matte with glossy accents",
+    "color_focus": null,
+    "design": "Long square nails on a deep dark brown hand with a soft matte finish. The base color is a rich deep emerald velvet matte. Each nail features a glossy black velvet velvet diagonal band from cuticle to tip, creating a luxurious texture contrast. The ring finger is an accent nail with an encapsulated dried white flower under a glossy crystal clear topcoat, bordered by delicate champagne gold filigree along the cuticle. Small, fine champagne gold snowflakes and tiny crystal accents are scattered subtly on the thumb and middle finger, catching light with a soft frost effect. Nails maintain a soft matte backdrop with selective glossy highlights on the velvet bands and floral encapsulation, radiating an elegant festive winter look.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 7/10 - none",
+    "pose": "04-flat-on-knee",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long square nails, perfectly manicured, clean cuticles, flawless soft matte with glossy accents gel finish, with champagne gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: deep emerald velvet, soft matte black, champagne gold, crystal white. Design: Long square nails on a deep dark brown hand with a soft matte finish. The base color is a rich deep emerald velvet matte. Each nail features a glossy black velvet velvet diagonal band from cuticle to tip, creating a luxurious texture contrast. The ring finger is an accent nail with an encapsulated dried white flower under a glossy crystal clear topcoat, bordered by delicate champagne gold filigree along the cuticle. Small, fine champagne gold snowflakes and tiny crystal accents are scattered subtly on the thumb and middle finger, catching light with a soft frost effect. Nails maintain a soft matte backdrop with selective glossy highlights on the velvet bands and floral encapsulation, radiating an elegant festive winter look. Technique emphasis: encapsulated dried flowers. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of Christmas (red, emerald, gold, festive sparkle); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, deep dark brown, a Black woman's skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
