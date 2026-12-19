@@ -7293,7 +7293,10 @@
     "image": "posts/2026-12-19-winter-092507-2c6fa.jpg",
     "feed_image": "posts/2026-12-19-winter-092507-2c6fa-feed.jpg",
     "slot": "morning",
-    "instagram": null,
+    "instagram": {
+      "feed_id": "18023199017958122",
+      "posted": "2026-12-19T09:25:28-08:00"
+    },
     "caption": "Dive into winter luxury with this deep emerald velvet set kissed by champagne gold glitter fading from the tip and sparkling crystal snowflake accents. The sheer jelly finish adds a soft glow, perfect for long, elegant nails this season. Let this rich, frosted design inspire your next pampering moment at the spa. Treat your hands to the best nails in Modesto, CA—book your appointment today at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat winter textures or accents make you feel cozy and luxe on your nails?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration",
     "hashtags": [
       "#VenetianNailSpaModesto",
@@ -7320,9 +7323,6 @@
     "pose": "02-diagonal-on-knit",
     "text_model": "gpt-4.1-mini",
     "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand seen from the back at a steep diagonal, fingers relaxed and gently curved, pointing down toward the lower left, resting on a soft knit surface; four long nails in sharp focus stacked diagonally from top to bottom, the thumb softly out of focus at the top left; very shallow depth of field. NAILS: long coffin nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with champagne gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: deep emerald velvet, champagne gold, crystal white, sheer jelly. Design: One visible hand with long coffin-shaped nails in a sheer jelly finish over a deep emerald velvet base. Each nail features a delicate champagne gold glitter fade starting at the tips and softly blending down toward the middle of the nail. The ring finger stands out with a luxury crystal snowflake accent near the cuticle, surrounded by tiny scattered crystal white frost flecks that shimmer subtly against the velvet green background. Technique emphasis: glitter fade from the tip. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
-    "quality": "medium",
-    "publication_pending": {
-      "instagram_feed": "2026-12-19T09:25:11-08:00"
-    }
+    "quality": "medium"
   }
 ]
