@@ -7444,5 +7444,53 @@
       "posted": "2026-12-19T17:49:35-08:00",
       "story_id": "1150005177664986"
     }
+  },
+  {
+    "id": "2026-12-20-winter-104707-d6eee",
+    "date": "2026-12-20",
+    "created": "2026-12-20T10:47:07-08:00",
+    "season": "winter",
+    "holiday": "Christmas (red, emerald, gold, festive sparkle)",
+    "title": "Emerald Velvet Snowflakes",
+    "palette": [
+      "emerald green velvet",
+      "gold metallic",
+      "milky white frost",
+      "crystal clear rhinestones"
+    ],
+    "palette_text": "emerald green velvet, gold metallic, milky white frost, crystal clear rhinestones",
+    "technique": "rhinestone clusters",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-20-winter-104707-d6eee.jpg",
+    "feed_image": "posts/2026-12-20-winter-104707-d6eee-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Step into the season with emerald velvet nails kissed by frosty white and gold sparkle ❄️ This long almond set blends soft velvet cat-eye shimmer with radiant snowflake rhinestone clusters—pure winter luxury and perfect Modesto nail art inspiration. Ready to glow for the holidays? Book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597 today.\n\nWhich winter element do you love most on your nails: velvet texture, sparkling rhinestones, or frosty white tones?\n\nNew to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#VelvetCatEye",
+      "#WinterNails",
+      "#ChristmasNailArt"
+    ],
+    "full_caption": "Step into the season with emerald velvet nails kissed by frosty white and gold sparkle ❄️ This long almond set blends soft velvet cat-eye shimmer with radiant snowflake rhinestone clusters—pure winter luxury and perfect Modesto nail art inspiration. Ready to glow for the holidays? Book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597 today.\n\nWhich winter element do you love most on your nails: velvet texture, sparkling rhinestones, or frosty white tones?\n\nNew to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #VelvetCatEye #WinterNails #ChristmasNailArt",
+    "alt_text": "A single hand with medium skin tone resting on a white furry surface, showing almond-shaped nails painted in dark green with gold criss-cross patterns, and one white nail with gold and crystal embellishments. The hand wears gold rings. AI-generated image.",
+    "question": "Which winter element do you love most on your nails: velvet texture, sparkling rhinestones, or frosty white tones?",
+    "welcome": "New to Venetian Nail Spa? Welcome! Short and sweet or long and glam: what's your style?",
+    "seo_phrase": "Modesto nail art",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "almond",
+    "skin": "light tan",
+    "finish": "velvet cat-eye",
+    "color_focus": null,
+    "design": "One visible hand with light tan skin posed on a soft white faux fur throw. Long almond-shaped nails showcase a luxe velvet cat-eye finish in deep emerald green on all nails except the ring finger. The ring finger features a milky white frost velvet cat-eye base with a sparkling cluster of gold and clear rhinestones forming a delicate snowflake pattern. The other nails have subtle gold metallic thin lines creating an elegant lattice design, accented with tiny crystal rhinestones scattered like frost. The overall effect is a rich winter holiday look combining soft velvet shine, frosty white brilliance, and luxe golden shimmer.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 5/10 - none",
+    "pose": "04-flat-on-knee",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long almond nails, perfectly manicured, clean cuticles, flawless velvet cat-eye gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: emerald green velvet, gold metallic, milky white frost, crystal clear rhinestones. Design: One visible hand with light tan skin posed on a soft white faux fur throw. Long almond-shaped nails showcase a luxe velvet cat-eye finish in deep emerald green on all nails except the ring finger. The ring finger features a milky white frost velvet cat-eye base with a sparkling cluster of gold and clear rhinestones forming a delicate snowflake pattern. The other nails have subtle gold metallic thin lines creating an elegant lattice design, accented with tiny crystal rhinestones scattered like frost. The overall effect is a rich winter holiday look combining soft velvet shine, frosty white brilliance, and luxe golden shimmer. Technique emphasis: rhinestone clusters. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of Christmas (red, emerald, gold, festive sparkle); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
