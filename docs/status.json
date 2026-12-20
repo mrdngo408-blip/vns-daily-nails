@@ -1,5 +1,5 @@
 {
-  "ok": false,
-  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 6/10 - Middle finger appears unnaturally bent and possibly malformed. Ring finger nail edge looks cut off by the frame. | pose 6/10 - blurry nails on thumb and index finger, slight unnatural nail edge on middle finger",
-  "time": "2026-12-19 05:25 PM PT"
+  "ok": true,
+  "message": "Made 1 new post(s).",
+  "time": "2026-12-19 05:49 PM PT"
 }
