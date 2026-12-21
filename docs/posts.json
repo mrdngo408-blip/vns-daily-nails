@@ -7614,5 +7614,53 @@
       "posted": "2026-12-20T17:32:45-08:00",
       "story_id": "2450300962432952"
     }
+  },
+  {
+    "id": "2026-12-21-winter-092625-87f51",
+    "date": "2026-12-21",
+    "created": "2026-12-21T09:26:26-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "Midnight Swirl Elegance",
+    "palette": [
+      "midnight black",
+      "champagne gold",
+      "silver glitter",
+      "sheer jelly"
+    ],
+    "palette_text": "midnight black, champagne gold, silver glitter, sheer jelly",
+    "technique": "abstract flowing swirls",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-21-winter-092625-87f51.jpg",
+    "feed_image": "posts/2026-12-21-winter-092625-87f51-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Step into New Year's Eve luxury with these rich midnight black swirls on sheer jelly nails, accented by sparkling champagne gold and silver glitter. This luxe set blends abstract flowing artistry with delicate frost and crystal touches — perfect for ringing in the season in style at our nail salon in Modesto. Elevate your look this winter and let your nails celebrate with you! ✨ Book your appointment now at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat’s your favorite way to add sparkle to a luxe mani for special occasions?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#NewYearsNails",
+      "#LongSquareNails",
+      "#WinterLuxury"
+    ],
+    "full_caption": "Step into New Year's Eve luxury with these rich midnight black swirls on sheer jelly nails, accented by sparkling champagne gold and silver glitter. This luxe set blends abstract flowing artistry with delicate frost and crystal touches — perfect for ringing in the season in style at our nail salon in Modesto. Elevate your look this winter and let your nails celebrate with you! ✨ Book your appointment now at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat’s your favorite way to add sparkle to a luxe mani for special occasions?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #NewYearsNails #LongSquareNails #WinterLuxury",
+    "alt_text": "A dark-skinned left hand with long square nails featuring a dark marble and gold foil design, some nails embellished with small gems, resting on a black knitted fabric. AI-generated image.",
+    "question": "What’s your favorite way to add sparkle to a luxe mani for special occasions?",
+    "welcome": "So happy you found us! What nail look are you planning next?",
+    "seo_phrase": "nail salon in Modesto",
+    "style": "luxe",
+    "skin_step": "black",
+    "length": "long",
+    "shape": "square",
+    "skin": "deep dark brown, a Black woman's",
+    "finish": "sheer jelly",
+    "color_focus": null,
+    "design": "A single visible hand with deep dark brown skin tone, posed on a charcoal cashmere sweater. Long square nails feature a sheer jelly base with subtle black jelly swirls flowing abstractly across each nail. Champagne gold foil shards highlight the swirl edges, shimmering softly with silver micro-glitter accents scattered irregularly, creating a luxe frosted effect. The ring finger acts as an accent nail with a denser swirl and a small cluster of crystal accents near the cuticle in champagne gold, enhancing the festive New Year's Eve glamour.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 3/10 - none",
+    "pose": "05-draped-over-edge",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand draped over the top edge of a smooth natural object, seen from the back, fingers hanging down over the edge toward the camera with the nails pointing down, thumb partly visible at the side; light neutral background. NAILS: long square nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with champagne gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: midnight black, champagne gold, silver glitter, sheer jelly. Design: A single visible hand with deep dark brown skin tone, posed on a charcoal cashmere sweater. Long square nails feature a sheer jelly base with subtle black jelly swirls flowing abstractly across each nail. Champagne gold foil shards highlight the swirl edges, shimmering softly with silver micro-glitter accents scattered irregularly, creating a luxe frosted effect. The ring finger acts as an accent nail with a denser swirl and a small cluster of crystal accents near the cuticle in champagne gold, enhancing the festive New Year's Eve glamour. Technique emphasis: abstract flowing swirls. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, deep dark brown, a Black woman's skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
