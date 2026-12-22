@@ -7842,5 +7842,53 @@
       "posted": "2026-12-22T09:19:15-08:00",
       "story_id": "1696477275512615"
     }
+  },
+  {
+    "id": "2026-12-22-winter-122503-4c717",
+    "date": "2026-12-22",
+    "created": "2026-12-22T12:25:03-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "Midnight Velvet Celebration",
+    "palette": [
+      "midnight black",
+      "rose gold",
+      "jet black",
+      "glittering gold"
+    ],
+    "palette_text": "midnight black, rose gold, jet black, glittering gold",
+    "technique": "velvet cat-eye shimmer",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-22-winter-122503-4c717.jpg",
+    "feed_image": "posts/2026-12-22-winter-122503-4c717-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Step into New Year's Eve with this Midnight Velvet Celebration set✨\nDeep midnight black velvet cat-eye nails shimmer with rose gold and dazzling gold accents for a luxe touch. The accented snowflake on the ring finger adds festive elegance.\nPerfect for the best nails in Modesto, CA this season – create your own celebration glow! Book your VIP appointment at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat winter celebration would you wear this shimmering velvet look to?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#VelvetCatEye",
+      "#LongCoffinNails",
+      "#NewYearsEveLook"
+    ],
+    "full_caption": "Step into New Year's Eve with this Midnight Velvet Celebration set✨\nDeep midnight black velvet cat-eye nails shimmer with rose gold and dazzling gold accents for a luxe touch. The accented snowflake on the ring finger adds festive elegance.\nPerfect for the best nails in Modesto, CA this season – create your own celebration glow! Book your VIP appointment at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat winter celebration would you wear this shimmering velvet look to?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #VelvetCatEye #LongCoffinNails #NewYearsEveLook",
+    "alt_text": "A dark-skinned left hand with long, squared black and glittery nails. Two gold rings with clear stones are worn on the ring and middle fingers. The hand is partially covered by a dark ribbed sweater sleeve against a dark background. AI-generated image.",
+    "question": "What winter celebration would you wear this shimmering velvet look to?",
+    "welcome": "Just found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?",
+    "seo_phrase": "best nails in Modesto, CA",
+    "style": "luxe",
+    "skin_step": "dark tan",
+    "length": "long",
+    "shape": "coffin",
+    "skin": "dark tan, deep warm brown",
+    "finish": "velvet cat-eye",
+    "color_focus": null,
+    "design": "One visible hand with long coffin-shaped nails over dark tan skin tones, featuring a velvet cat-eye shimmer finish in deep midnight black on all nails except the ring finger. The ring finger presents a luxurious rose gold velvet cat-eye base with scattered fine gold glitter and an elegant rose gold metallic snowflake accent near the cuticle. Each midnight black nail subtly shifts with velvet cat-eye shimmer, giving a dynamic but refined glow. The finish is rich and plush, perfectly coordinating with a charcoal cashmere sweater background, embodying New Year's Eve glamour with a tasteful mix of shimmer and sparkle.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 5/10 - none",
+    "pose": "06-upright-sleeve",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand held upright with the back of the hand facing the camera, fingers pointing straight up and gently spread, a ribbed sweater sleeve covering the wrist, two sparkly rings, soft warm side light against a dark background. NAILS: long coffin nails, perfectly manicured, clean cuticles, flawless velvet cat-eye gel finish, with rose gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: midnight black, rose gold, jet black, glittering gold. Design: One visible hand with long coffin-shaped nails over dark tan skin tones, featuring a velvet cat-eye shimmer finish in deep midnight black on all nails except the ring finger. The ring finger presents a luxurious rose gold velvet cat-eye base with scattered fine gold glitter and an elegant rose gold metallic snowflake accent near the cuticle. Each midnight black nail subtly shifts with velvet cat-eye shimmer, giving a dynamic but refined glow. The finish is rich and plush, perfectly coordinating with a charcoal cashmere sweater background, embodying New Year's Eve glamour with a tasteful mix of shimmer and sparkle. Technique emphasis: velvet cat-eye shimmer. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
