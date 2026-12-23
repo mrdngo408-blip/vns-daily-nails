@@ -7956,5 +7956,53 @@
       "posted": "2026-12-22T17:21:07-08:00",
       "story_id": "1531268865549670"
     }
+  },
+  {
+    "id": "2026-12-23-winter-091744-9cb89",
+    "date": "2026-12-23",
+    "created": "2026-12-23T09:17:44-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Velvet Marble Luxe",
+    "palette": [
+      "Christmas Red",
+      "Gold Metallic",
+      "Festive Sparkle",
+      "Deep Emerald Velvet"
+    ],
+    "palette_text": "Christmas Red, Gold Metallic, Festive Sparkle, Deep Emerald Velvet",
+    "technique": "marble with metallic veins",
+    "background": "deep emerald velvet",
+    "image": "posts/2026-12-23-winter-091744-9cb89.jpg",
+    "feed_image": "posts/2026-12-23-winter-091744-9cb89-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Wrap your nails in luxurious velvet and festive sparkle this winter. Rich Christmas red flows through marbled gold veins over a deep emerald velvet base, with a crystal snowflake accent for that perfect holiday glow ❄️✨. Inspired by warm nights and holiday lights, this lavish set is your season’s must-have look.\nExperience this elegant nail spa on McHenry Ave by booking your appointment now — link in bio or call 209-408-8597.\n\nWhich nail detail would you try next: velvet touches or sparkling marble veins?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoCA",
+      "#VelvetMarbleNails",
+      "#WinterNailArt",
+      "#TaperedSquareNails"
+    ],
+    "full_caption": "Wrap your nails in luxurious velvet and festive sparkle this winter. Rich Christmas red flows through marbled gold veins over a deep emerald velvet base, with a crystal snowflake accent for that perfect holiday glow ❄️✨. Inspired by warm nights and holiday lights, this lavish set is your season’s must-have look.\nExperience this elegant nail spa on McHenry Ave by booking your appointment now — link in bio or call 209-408-8597.\n\nWhich nail detail would you try next: velvet touches or sparkling marble veins?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoCA #VelvetMarbleNails #WinterNailArt #TaperedSquareNails",
+    "alt_text": "A close-up of a left hand with long almond-shaped nails painted with dark green, red, and gold wavy patterns and gold snowflake and bead decorations. The hand rests on dark green velvet fabric. AI-generated image.",
+    "question": "Which nail detail would you try next: velvet touches or sparkling marble veins?",
+    "welcome": "New here? Welcome to Venetian Nail Spa! What nail style are you loving lately?",
+    "seo_phrase": "nail spa on McHenry Ave",
+    "style": "luxe",
+    "skin_step": "white",
+    "length": "long",
+    "shape": "tapered square",
+    "skin": "fair white",
+    "finish": "sheer jelly",
+    "color_focus": "Christmas red, gold and festive sparkle",
+    "design": "One visible hand with long tapering square nails painted in a sheer jelly finish over a luxurious deep emerald velvet base. Each nail features elegant marble art with rich Christmas red and gold metallic veins that shimmer with festive sparkle. The ring finger acts as an accent nail adorned with delicate gold snowflake designs embellished with tiny crystal sparkles, while the other nails balance the look with velvet-inspired soft matte touches around the cuticle to enhance the overall luxe winter vibe.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 6/10 - none",
+    "pose": "01-curled-over-fabric",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single left hand seen from the back, entering from the right side of the frame, fingers pointing to the left and gently curled, resting on and lightly holding a fold of soft fabric. The index finger is on top, then middle, ring and pinky stacked diagonally below it, each slightly lower and more curled, softly separated so all four nails are fully visible. The thumb is tucked behind the fabric and not visible. Camera slightly above, close crop from the knuckles to the nail tips, hand centered. A thin dainty gold band on the ring finger. NAILS: long tapered square nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Christmas Red, Gold Metallic, Festive Sparkle, Deep Emerald Velvet. Design: One visible hand with long tapering square nails painted in a sheer jelly finish over a luxurious deep emerald velvet base. Each nail features elegant marble art with rich Christmas red and gold metallic veins that shimmer with festive sparkle. The ring finger acts as an accent nail adorned with delicate gold snowflake designs embellished with tiny crystal sparkles, while the other nails balance the look with velvet-inspired soft matte touches around the cuticle to enhance the overall luxe winter vibe. Technique emphasis: marble with metallic veins. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, fair white skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
