@@ -1,5 +1,5 @@
 {
-  "ok": true,
-  "message": "Made 1 new post(s).",
-  "time": "2026-12-22 12:25 PM PT"
+  "ok": false,
+  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 5/10 - Visible text watermark 'FABMOOD.COM' on nails | pose 5/10 - malformed and incorrectly attached middle finger, unnatural finger proportions and bending",
+  "time": "2026-12-22 05:16 PM PT"
 }
