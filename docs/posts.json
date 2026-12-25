@@ -8261,7 +8261,10 @@
     "image": "posts/2026-12-24-winter-172359-19113.jpg",
     "feed_image": "posts/2026-12-24-winter-172359-19113-feed.jpg",
     "slot": "evening",
-    "instagram": null,
+    "instagram": {
+      "feed_id": "17882898879567461",
+      "posted": "2026-12-24T17:24:21-08:00"
+    },
     "caption": "Classic French with a luxurious twist for winter elegance ❄️ Warm cranberry tips outlined in fine gold paired with subtle emerald hand-painted lines create a regal, festive look perfect for this season's celebrations. Inspired by velvet and frost — a chic design for anyone dreaming of luxury nails in Modesto this winter. Book your holiday manicure at Venetian Nail Spa (link in bio) or call 209-408-8597 today.\n\nWhich subtle detail would you add to your next French mani for a seasonal touch?\n\nWelcome to Venetian Nail Spa! New here? We'd love to hear your favorite nail vibe.\n\n✨ AI-generated design inspiration",
     "hashtags": [
       "#VenetianNailSpaModesto",
@@ -8288,9 +8291,6 @@
     "pose": "05-draped-over-edge",
     "text_model": "gpt-4.1-mini",
     "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand draped over the top edge of a smooth natural object, seen from the back, fingers hanging down over the edge toward the camera with the nails pointing down, thumb partly visible at the side; light neutral background. NAILS: a CLASSIC FRENCH TIP set on medium almond nails: sheer natural pink/nude base on every nail with a crisp, clean, evenly curved tip line (cranberry tips with a fine gold edge). Add a small, delicate design accent on only one or two nails (fine hand-painted line art); the rest stay clean classic French. Flawless high-gloss gel finish, clean cuticles. Elegant, timeless and understated - no heavy chrome, no big crystals, no busy patterns. Color palette: ivory sheer base, cranberry tips, fine gold edge, emerald green line art. Design: One visible hand with fair white skin posed elegantly on an ivory chunky knit sweater. The medium almond-shaped long nails feature a classic French tip set with sheer ivory bases and crisp cranberry tips edged with a fine delicate gold line. The ring finger has a refined hand-painted design: a thin emerald green swirl framing a tiny gold snowflake accent, accented with micro crystal sparkle highlights. All nails have a smooth, high-gloss finish that catches light like polished gemstones. Technique emphasis: classic French tip with a delicate design accent. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft ivory chunky knit sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, fair white skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
-    "quality": "medium",
-    "publication_pending": {
-      "instagram_feed": "2026-12-24T17:24:04-08:00"
-    }
+    "quality": "medium"
   }
 ]
