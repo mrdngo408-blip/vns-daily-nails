@@ -8355,5 +8355,52 @@
       "posted": "2026-12-25T09:24:02-08:00",
       "story_id": "1722437149537696"
     }
+  },
+  {
+    "id": "2026-12-25-winter-122306-b6e4a",
+    "date": "2026-12-25",
+    "created": "2026-12-25T12:23:06-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Abstract Winter Elegance",
+    "palette": [
+      "Deep Wine",
+      "Champagne Gold",
+      "Pearl White"
+    ],
+    "palette_text": "Deep Wine, Champagne Gold, Pearl White",
+    "technique": "abstract painterly brush strokes",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-25-winter-122306-b6e4a.jpg",
+    "feed_image": "posts/2026-12-25-winter-122306-b6e4a-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Step into winter with this Abstract Winter Elegance mani, where deep wine meets the shimmer of champagne gold and the soft glow of pearl white. The sheer jelly base enhances the painterly brush stroke technique, perfect for those who love long, luxe nails this season. Featuring delicate snowflake crystal accents for a frosty finish, this look is your next seasonal inspiration for acrylic nails in Modesto. Book now at Venetian Nail Spa (link in bio) or call 209-408-8597 to glow through the season.\n\nWhich winter detail do you enjoy most for elevating your manicure this season?\n\nNew here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#ModestoNails",
+      "#VenetianNailSpaModesto",
+      "#DeepWineNails",
+      "#WinterNailArt",
+      "#LuxeCoffinNails"
+    ],
+    "full_caption": "Step into winter with this Abstract Winter Elegance mani, where deep wine meets the shimmer of champagne gold and the soft glow of pearl white. The sheer jelly base enhances the painterly brush stroke technique, perfect for those who love long, luxe nails this season. Featuring delicate snowflake crystal accents for a frosty finish, this look is your next seasonal inspiration for acrylic nails in Modesto. Book now at Venetian Nail Spa (link in bio) or call 209-408-8597 to glow through the season.\n\nWhich winter detail do you enjoy most for elevating your manicure this season?\n\nNew here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?\n\n✨ AI-generated design inspiration\n.\n#ModestoNails #VenetianNailSpaModesto #DeepWineNails #WinterNailArt #LuxeCoffinNails",
+    "alt_text": "A left hand with medium brown skin tone shows long coffin-shaped nails with burgundy polish and gold foil designs. The ring finger has a neutral base with gold and silver flakes. The hand rests on a soft white fur background. AI-generated image.",
+    "question": "Which winter detail do you enjoy most for elevating your manicure this season?",
+    "welcome": "New here? Welcome to the Venetian Nail Spa family! What's your must-have nail detail: chrome, gems or art?",
+    "seo_phrase": "acrylic nails in Modesto",
+    "style": "luxe",
+    "skin_step": "medium tan",
+    "length": "long",
+    "shape": "coffin",
+    "skin": "medium tan",
+    "finish": "sheer jelly",
+    "color_focus": "deep wine, champagne gold and pearl",
+    "design": "A single visible hand with medium tan skin posed on a soft white faux fur throw. The long coffin-shaped nails feature a sheer jelly finish in deep wine layered with abstract painterly brush strokes of champagne gold and pearl white across all nails. The ring finger serves as a luxurious accent nail with an artistic frosted effect combining pearl white and champagne gold brush strokes accented by tiny crystal snowflake details. The overall look is glossy, airy, and elegant reflecting winter's frosty yet warm luxe vibe.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 4/10 - none",
+    "pose": "01-curled-over-fabric",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single left hand seen from the back, entering from the right side of the frame, fingers pointing to the left and gently curled, resting on and lightly holding a fold of soft fabric. The index finger is on top, then middle, ring and pinky stacked diagonally below it, each slightly lower and more curled, softly separated so all four nails are fully visible. The thumb is tucked behind the fabric and not visible. Camera slightly above, close crop from the knuckles to the nail tips, hand centered. A thin dainty gold band on the ring finger. NAILS: long coffin nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Deep Wine, Champagne Gold, Pearl White. Design: A single visible hand with medium tan skin posed on a soft white faux fur throw. The long coffin-shaped nails feature a sheer jelly finish in deep wine layered with abstract painterly brush strokes of champagne gold and pearl white across all nails. The ring finger serves as a luxurious accent nail with an artistic frosted effect combining pearl white and champagne gold brush strokes accented by tiny crystal snowflake details. The overall look is glossy, airy, and elegant reflecting winter's frosty yet warm luxe vibe. Technique emphasis: abstract painterly brush strokes. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, medium tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
