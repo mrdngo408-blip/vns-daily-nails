@@ -8298,5 +8298,53 @@
       "posted": "2026-12-24T17:24:45-08:00",
       "story_id": "1843517920238370"
     }
+  },
+  {
+    "id": "2026-12-25-winter-092319-d6771",
+    "date": "2026-12-25",
+    "created": "2026-12-25T09:23:19-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "Midnight Frosted Veins",
+    "palette": [
+      "midnight navy",
+      "gold chrome",
+      "silver glitter",
+      "glazed pearl white"
+    ],
+    "palette_text": "midnight navy, gold chrome, silver glitter, glazed pearl white",
+    "technique": "gold chrome stained-glass outlines",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-25-winter-092319-d6771.jpg",
+    "feed_image": "posts/2026-12-25-winter-092319-d6771-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Celebrate New Year's Eve with the luxe glow of midnight navy and gold chrome. Frosty veins meet sparkling snowflakes on long oval nails, perfectly glazed for a pearl-like shine. Inspired by your favorite winter nights and our signature Modesto manicure experience. Ready to sparkle? Book your appointment now at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat winter-inspired detail makes you feel most festive on your nails?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#ModestoNails",
+      "#VenetianNailSpaModesto",
+      "#GoldChromeNails",
+      "#WinterNailArt",
+      "#LongOvalNails"
+    ],
+    "full_caption": "Celebrate New Year's Eve with the luxe glow of midnight navy and gold chrome. Frosty veins meet sparkling snowflakes on long oval nails, perfectly glazed for a pearl-like shine. Inspired by your favorite winter nights and our signature Modesto manicure experience. Ready to sparkle? Book your appointment now at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhat winter-inspired detail makes you feel most festive on your nails?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration\n.\n#ModestoNails #VenetianNailSpaModesto #GoldChromeNails #WinterNailArt #LongOvalNails",
+    "alt_text": "A hand with a medium skin tone displays long, almond-shaped nails with intricate nail art featuring navy blue, white, and gold geometric and snowflake designs. The hand rests on a grey knit fabric. AI-generated image.",
+    "question": "What winter-inspired detail makes you feel most festive on your nails?",
+    "welcome": "So happy you found us! What nail look are you planning next?",
+    "seo_phrase": "Modesto manicure",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "long oval",
+    "skin": "light tan",
+    "finish": "glazed pearl",
+    "color_focus": null,
+    "design": "A single visible hand with light tan skin tones shows long oval nails posed on a charcoal cashmere sweater. The nails are glazed pearl white as a base with delicate gold chrome stained-glass outlines creating intricate, abstract veins and geometric panels. The ring finger features a sparkling silver glitter snowflake accent over a midnight navy base, surrounded by gold chrome frame details. The remaining nails alternate sections of midnight navy and glazed pearl with subtle frost effects, creating a luminous and luxurious winter look.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 6/10 - none",
+    "pose": "07-resting-at-table",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting on a soft knit fabric at a cozy table setting, seen from the back, fingers relaxed and gently curved, pointing down toward the lower left and slightly spread so all four nails are clearly visible; the thumb is hidden; a gold ring with a deep red stone on one finger and a thin gold band on another; warm candle-lit, softly blurred background. NAILS: long long oval nails, perfectly manicured, clean cuticles, flawless glazed pearl gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: midnight navy, gold chrome, silver glitter, glazed pearl white. Design: A single visible hand with light tan skin tones shows long oval nails posed on a charcoal cashmere sweater. The nails are glazed pearl white as a base with delicate gold chrome stained-glass outlines creating intricate, abstract veins and geometric panels. The ring finger features a sparkling silver glitter snowflake accent over a midnight navy base, surrounded by gold chrome frame details. The remaining nails alternate sections of midnight navy and glazed pearl with subtle frost effects, creating a luminous and luxurious winter look. Technique emphasis: gold chrome stained-glass outlines. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
