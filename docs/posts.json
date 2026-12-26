@@ -8525,5 +8525,53 @@
       "posted": "2026-12-26T11:22:33-08:00",
       "story_id": "1544380614207746"
     }
+  },
+  {
+    "id": "2026-12-26-winter-142117-26884",
+    "date": "2026-12-26",
+    "created": "2026-12-26T14:21:17-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Crimson Bloom Elegance",
+    "palette": [
+      "Christmas Red",
+      "Gold",
+      "Festive Sparkle",
+      "Soft Matte Black"
+    ],
+    "palette_text": "Christmas Red, Gold, Festive Sparkle, Soft Matte Black",
+    "technique": "hand-painted fine-line florals",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-26-winter-142117-26884.jpg",
+    "feed_image": "posts/2026-12-26-winter-142117-26884-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "This season's look sparkles with warm Christmas red and delicate gold hand-painted florals for timeless elegance. The soft matte finish contrasts beautifully with glossy gold accents and festive crystals for a luxe winter vibe. Cozy up your style with these long tapered squares perfect for statement days ahead. Experience this beauty at our nail spa on McHenry Ave. Book your spot now—link in bio or call 209-408-8597! 🎄\n\nWhich detail do you love most in a winter mani—delicate florals or sparkle accents?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#ChristmasRedNails",
+      "#WinterNailArt",
+      "#TaperedSquareNails"
+    ],
+    "full_caption": "This season's look sparkles with warm Christmas red and delicate gold hand-painted florals for timeless elegance. The soft matte finish contrasts beautifully with glossy gold accents and festive crystals for a luxe winter vibe. Cozy up your style with these long tapered squares perfect for statement days ahead. Experience this beauty at our nail spa on McHenry Ave. Book your spot now—link in bio or call 209-408-8597! 🎄\n\nWhich detail do you love most in a winter mani—delicate florals or sparkle accents?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #ChristmasRedNails #WinterNailArt #TaperedSquareNails",
+    "alt_text": "A left hand with long matte red nails decorated with small gold snowflake designs. The ring finger has a glossy black nail with ornate gold floral and butterfly patterns. The hand wears gold rings and rests on a dark textured fabric. AI-generated image.",
+    "question": "Which detail do you love most in a winter mani—delicate florals or sparkle accents?",
+    "welcome": "Just found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?",
+    "seo_phrase": "nail spa on McHenry Ave",
+    "style": "luxe",
+    "skin_step": "white",
+    "length": "long",
+    "shape": "tapered square",
+    "skin": "fair white",
+    "finish": "soft matte with glossy accents",
+    "color_focus": "Christmas red, gold and festive sparkle",
+    "design": "One visible hand with long tapered square nails over fair white skin, posed gracefully on a charcoal cashmere sweater. The nails have a rich, soft matte Christmas red base on all but the ring finger, which features a glossy black base adorned with hand-painted fine-line gold florals and subtle gold foiled veins. Delicate gold snowflake accents sparkle finely on the thumb and pinky, enhanced by tiny festive crystal sparkles scattered lightly across the red nails. The glossy floral accent nail creates striking contrast, blending warmth and winter festivity in a luxe design.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 4/10 - none",
+    "pose": "04-flat-on-knee",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long tapered square nails, perfectly manicured, clean cuticles, flawless soft matte with glossy accents gel finish, with silver accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: Christmas Red, Gold, Festive Sparkle, Soft Matte Black. Design: One visible hand with long tapered square nails over fair white skin, posed gracefully on a charcoal cashmere sweater. The nails have a rich, soft matte Christmas red base on all but the ring finger, which features a glossy black base adorned with hand-painted fine-line gold florals and subtle gold foiled veins. Delicate gold snowflake accents sparkle finely on the thumb and pinky, enhanced by tiny festive crystal sparkles scattered lightly across the red nails. The glossy floral accent nail creates striking contrast, blending warmth and winter festivity in a luxe design. Technique emphasis: hand-painted fine-line florals. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, fair white skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
