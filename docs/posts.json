@@ -8639,5 +8639,53 @@
       "posted": "2026-12-26T18:20:19-08:00",
       "story_id": "1531096212446928"
     }
+  },
+  {
+    "id": "2026-12-27-winter-085514-d2aa0",
+    "date": "2026-12-27",
+    "created": "2026-12-27T08:55:14-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Emerald Tortoise Luxe",
+    "palette": [
+      "deep emerald velvet",
+      "rich amber tortoiseshell",
+      "shimmering gold flecks",
+      "glazed pearl"
+    ],
+    "palette_text": "deep emerald velvet, rich amber tortoiseshell, shimmering gold flecks, glazed pearl",
+    "technique": "tortoiseshell with gold flecks",
+    "background": "deep emerald velvet",
+    "image": "posts/2026-12-27-winter-085514-d2aa0.jpg",
+    "feed_image": "posts/2026-12-27-winter-085514-d2aa0-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Step into winter elegance with this long soft stiletto set featuring deep emerald velvet and warm tortoiseshell with gold flecks. The glazed pearl finish adds subtle glow that’s perfect for chilly evenings✨. Inspired by rich textures and luxe comfort, it’s your new go-to indulgence this season. Treat yourself to this sophisticated look and book your gel nails in Modesto today at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich jewel tone would you mix with emerald for your perfect winter mani?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#CentralValleyNails",
+      "#TortoiseShellNails",
+      "#WinterNailArt",
+      "#SoftStilettoNails"
+    ],
+    "full_caption": "Step into winter elegance with this long soft stiletto set featuring deep emerald velvet and warm tortoiseshell with gold flecks. The glazed pearl finish adds subtle glow that’s perfect for chilly evenings✨. Inspired by rich textures and luxe comfort, it’s your new go-to indulgence this season. Treat yourself to this sophisticated look and book your gel nails in Modesto today at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich jewel tone would you mix with emerald for your perfect winter mani?\n\nNew here? Welcome to Venetian Nail Spa! What nail style are you loving lately?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #CentralValleyNails #TortoiseShellNails #WinterNailArt #SoftStilettoNails",
+    "alt_text": "A close-up of a single hand with medium brown skin resting on a dark green velvet fabric. The nails are long, almond-shaped, and feature a green and brown marbled design with gold star and glitter accents. AI-generated image.",
+    "question": "Which jewel tone would you mix with emerald for your perfect winter mani?",
+    "welcome": "New here? Welcome to Venetian Nail Spa! What nail style are you loving lately?",
+    "seo_phrase": "gel nails in Modesto",
+    "style": "luxe",
+    "skin_step": "medium tan",
+    "length": "long",
+    "shape": "soft stiletto",
+    "skin": "medium tan",
+    "finish": "glazed pearl",
+    "color_focus": null,
+    "design": "One visible hand with medium tan skin and long soft stiletto nails. All nails feature a deep emerald velvet base in a glazed pearl finish, overlaid with a rich amber tortoiseshell pattern accented by delicate gold flecks that catch the light. The ring finger is an accent nail, showcasing a more concentrated gold fleck arrangement that sparkles luxuriously against the emerald velvet base.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 5/10 - none",
+    "pose": "05-draped-over-edge",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand draped over the top edge of a smooth natural object, seen from the back, fingers hanging down over the edge toward the camera with the nails pointing down, thumb partly visible at the side; light neutral background. NAILS: long soft stiletto nails, perfectly manicured, clean cuticles, flawless glazed pearl gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: deep emerald velvet, rich amber tortoiseshell, shimmering gold flecks, glazed pearl. Design: One visible hand with medium tan skin and long soft stiletto nails. All nails feature a deep emerald velvet base in a glazed pearl finish, overlaid with a rich amber tortoiseshell pattern accented by delicate gold flecks that catch the light. The ring finger is an accent nail, showcasing a more concentrated gold fleck arrangement that sparkles luxuriously against the emerald velvet base. Technique emphasis: tortoiseshell with gold flecks. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, medium tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
