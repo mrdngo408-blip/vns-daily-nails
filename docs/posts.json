@@ -8719,7 +8719,7 @@
     "instagram": {
       "feed_id": "18255523753312042",
       "posted": "2026-12-27T12:26:52-08:00",
-      "story_error": "Instagram API error 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"ASosuqtkBr1LN"
+      "story_id": "18660598450005383"
     },
     "caption": "Wrap your nails in warmth and luxury with this Velvet Snowfall Elegance set. The sheer jelly base lets the wintery black cherry and delicate blush sweater textures shine, all accented by shimmering rose gold snowflakes for that perfect frost-kissed glow. This season’s chic inspiration is here at your favorite Central Valley nail salon. Book your luxe winter look at Venetian Nail Spa today — link in bio or call 209-408-8597. Elevate your cozy style now! ❄️\n\nWhich nail detail do you love most for your winter manicure—textured cozy knits or sparkling snowflake accents?\n\nWelcome, new friends! What nail trend has caught your eye lately?\n\n✨ AI-generated design inspiration",
     "hashtags": [
@@ -8752,9 +8752,6 @@
       "post_id": "271116699414616_122342215148240822",
       "posted": "2026-12-27T12:27:10-08:00",
       "story_id": "3354593278073358"
-    },
-    "publication_pending": {
-      "instagram_story": "2026-12-27T13:22:40-08:00"
     }
   }
 ]
