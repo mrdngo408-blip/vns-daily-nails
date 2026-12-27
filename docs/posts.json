@@ -8582,5 +8582,53 @@
       "posted": "2026-12-26T14:22:00-08:00",
       "story_id": "2394912194618653"
     }
+  },
+  {
+    "id": "2026-12-26-winter-181948-47507",
+    "date": "2026-12-26",
+    "created": "2026-12-26T18:19:48-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Velvet Frosted Elegance",
+    "palette": [
+      "icy blue",
+      "silver",
+      "pearl white",
+      "gold"
+    ],
+    "palette_text": "icy blue, silver, pearl white, gold",
+    "technique": "glazed pearl chrome",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-26-winter-181948-47507.jpg",
+    "feed_image": "posts/2026-12-26-winter-181948-47507-feed.jpg",
+    "slot": "evening",
+    "instagram": null,
+    "caption": "Step into winter with these velvet cat-eye icy blues touched by silver snowflakes and gold shimmer ❄️✨ The soft frost tips and glazed pearl chrome finish create a glowing, elegant look perfect for long almond nails this season. Let this set inspire your next Modesto nail art — book your appointment at Venetian Nail Spa today! Link in bio or call 209-408-8597 to treat yourself to luxe winter elegance.\n\nWhich winter accent do you love most for adding sparkle and warmth to your nails?\n\nNew to our page? Welcome! What colors are you wearing on your nails this season?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#VelvetCatEye",
+      "#WinterNails2026",
+      "#IcyBlueNails"
+    ],
+    "full_caption": "Step into winter with these velvet cat-eye icy blues touched by silver snowflakes and gold shimmer ❄️✨ The soft frost tips and glazed pearl chrome finish create a glowing, elegant look perfect for long almond nails this season. Let this set inspire your next Modesto nail art — book your appointment at Venetian Nail Spa today! Link in bio or call 209-408-8597 to treat yourself to luxe winter elegance.\n\nWhich winter accent do you love most for adding sparkle and warmth to your nails?\n\nNew to our page? Welcome! What colors are you wearing on your nails this season?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #VelvetCatEye #WinterNails2026 #IcyBlueNails",
+    "alt_text": "A single hand with medium skin tone wearing a white ribbed sweater sleeve, displaying long oval nails with a shiny light blue polish and glitter accent on the ring finger. The hand has two gold rings with gemstones. AI-generated image.",
+    "question": "Which winter accent do you love most for adding sparkle and warmth to your nails?",
+    "welcome": "New to our page? Welcome! What colors are you wearing on your nails this season?",
+    "seo_phrase": "Modesto nail art",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "almond",
+    "skin": "light tan",
+    "finish": "velvet cat-eye",
+    "color_focus": null,
+    "design": "One visible hand with long almond-shaped nails resting on a plush white faux fur throw. The nails feature a luxurious velvet cat-eye finish in shimmering icy blue with a faint frosted white gradient at the tips. On the ring finger, an accent nail is adorned with a delicate cluster of silver snowflake designs and tiny gold crystals, catching the light and adding an elegant sparkle. The subtle cat-eye shimmer creates a glowing diagonal streak on each nail, complemented by fine gold metallic lines at the cuticle that echo frost patterns. The overall effect is a harmonious blend of icy winter chill and rich warm gold accents for a luxe seasonal vibe.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 7/10 - none",
+    "pose": "06-upright-sleeve",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand held upright with the back of the hand facing the camera, fingers pointing straight up and gently spread, a ribbed sweater sleeve covering the wrist, two sparkly rings, soft warm side light against a dark background. NAILS: long almond nails, perfectly manicured, clean cuticles, flawless velvet cat-eye gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: icy blue, silver, pearl white, gold. Design: One visible hand with long almond-shaped nails resting on a plush white faux fur throw. The nails feature a luxurious velvet cat-eye finish in shimmering icy blue with a faint frosted white gradient at the tips. On the ring finger, an accent nail is adorned with a delicate cluster of silver snowflake designs and tiny gold crystals, catching the light and adding an elegant sparkle. The subtle cat-eye shimmer creates a glowing diagonal streak on each nail, complemented by fine gold metallic lines at the cuticle that echo frost patterns. The overall effect is a harmonious blend of icy winter chill and rich warm gold accents for a luxe seasonal vibe. Technique emphasis: glazed pearl chrome. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
