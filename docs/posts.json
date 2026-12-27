@@ -8696,5 +8696,53 @@
       "posted": "2026-12-27T09:00:30-08:00",
       "story_id": "2092340004791084"
     }
+  },
+  {
+    "id": "2026-12-27-winter-122631-21418",
+    "date": "2026-12-27",
+    "created": "2026-12-27T12:26:31-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Velvet Snowfall Elegance",
+    "palette": [
+      "black cherry",
+      "rose gold",
+      "blush",
+      "sheer jelly"
+    ],
+    "palette_text": "black cherry, rose gold, blush, sheer jelly",
+    "technique": "cozy sweater-knit 3D texture",
+    "background": "ivory chunky knit sweater",
+    "image": "posts/2026-12-27-winter-122631-21418.jpg",
+    "feed_image": "posts/2026-12-27-winter-122631-21418-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Wrap your nails in warmth and luxury with this Velvet Snowfall Elegance set. The sheer jelly base lets the wintery black cherry and delicate blush sweater textures shine, all accented by shimmering rose gold snowflakes for that perfect frost-kissed glow. This season’s chic inspiration is here at your favorite Central Valley nail salon. Book your luxe winter look at Venetian Nail Spa today — link in bio or call 209-408-8597. Elevate your cozy style now! ❄️\n\nWhich nail detail do you love most for your winter manicure—textured cozy knits or sparkling snowflake accents?\n\nWelcome, new friends! What nail trend has caught your eye lately?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#ModestoNails",
+      "#VenetianNailSpaModesto",
+      "#VelvetNails",
+      "#WinterNailArt",
+      "#CozyKnits"
+    ],
+    "full_caption": "Wrap your nails in warmth and luxury with this Velvet Snowfall Elegance set. The sheer jelly base lets the wintery black cherry and delicate blush sweater textures shine, all accented by shimmering rose gold snowflakes for that perfect frost-kissed glow. This season’s chic inspiration is here at your favorite Central Valley nail salon. Book your luxe winter look at Venetian Nail Spa today — link in bio or call 209-408-8597. Elevate your cozy style now! ❄️\n\nWhich nail detail do you love most for your winter manicure—textured cozy knits or sparkling snowflake accents?\n\nWelcome, new friends! What nail trend has caught your eye lately?\n\n✨ AI-generated design inspiration\n.\n#ModestoNails #VenetianNailSpaModesto #VelvetNails #WinterNailArt #CozyKnits",
+    "alt_text": "A right hand resting on a cream-colored knitted fabric, showing four long nails. The nails have two designs: two are glossy dark red with rhinestone decorations and gold branch detailing, and two are matte pink with a knitted texture pattern. The hand has medium brown skin tone and wears a gold ring",
+    "question": "Which nail detail do you love most for your winter manicure—textured cozy knits or sparkling snowflake accents?",
+    "welcome": "Welcome, new friends! What nail trend has caught your eye lately?",
+    "seo_phrase": "Central Valley nail salon",
+    "style": "luxe",
+    "skin_step": "dark tan",
+    "length": "long",
+    "shape": "square",
+    "skin": "dark tan, deep warm brown",
+    "finish": "sheer jelly",
+    "color_focus": null,
+    "design": "One visible hand with dark tan skin posed on an ivory chunky knit sweater. Long square nails feature a sheer jelly base with a cozy 3D sweater-knit texture replicated on the thumb, middle, and pinky nails in soft blush tones. The index and ring fingers are painted in glossy black cherry sheer jelly with delicate rose gold velvet powder accents forming abstract snowy branches on the ring finger as an accent nail. Tiny rose gold crystal snowflakes are placed near the cuticles on the index and ring fingers for sparkling wintry accents.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 4/10 - none",
+    "pose": "01-curled-over-fabric",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single left hand seen from the back, entering from the right side of the frame, fingers pointing to the left and gently curled, resting on and lightly holding a fold of soft fabric. The index finger is on top, then middle, ring and pinky stacked diagonally below it, each slightly lower and more curled, softly separated so all four nails are fully visible. The thumb is tucked behind the fabric and not visible. Camera slightly above, close crop from the knuckles to the nail tips, hand centered. A thin dainty gold band on the ring finger. NAILS: long square nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: black cherry, rose gold, blush, sheer jelly. Design: One visible hand with dark tan skin posed on an ivory chunky knit sweater. Long square nails feature a sheer jelly base with a cozy 3D sweater-knit texture replicated on the thumb, middle, and pinky nails in soft blush tones. The index and ring fingers are painted in glossy black cherry sheer jelly with delicate rose gold velvet powder accents forming abstract snowy branches on the ring finger as an accent nail. Tiny rose gold crystal snowflakes are placed near the cuticles on the index and ring fingers for sparkling wintry accents. Technique emphasis: cozy sweater-knit 3D texture. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft ivory chunky knit sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
