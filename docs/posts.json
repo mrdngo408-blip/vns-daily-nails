@@ -8867,5 +8867,52 @@
       "posted": "2026-12-28T09:22:35-08:00",
       "story_id": "1973172673655786"
     }
+  },
+  {
+    "id": "2026-12-28-winter-115832-aa102",
+    "date": "2026-12-28",
+    "created": "2026-12-28T11:58:32-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "Emerald Velvet French Glow",
+    "palette": [
+      "deep emerald velvet",
+      "soft matte rose gold",
+      "glossy crystal white"
+    ],
+    "palette_text": "deep emerald velvet, soft matte rose gold, glossy crystal white",
+    "technique": "modern French tip variation",
+    "background": "deep emerald velvet",
+    "image": "posts/2026-12-28-winter-115832-aa102.jpg",
+    "feed_image": "posts/2026-12-28-winter-115832-aa102-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Celebrate New Year’s Eve with this luxe emerald velvet French glow ✨ Deep emerald matte velvet nails are perfectly paired with glossy rose gold accents and crisp crystal white tips. A single sparkling snowflake accent nail adds subtle festive magic. This is the Modesto manicure inspiration you want for this season's winter events — book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597 to secure yours today!\n\nWhich nail detail would you choose to highlight for your next winter mani — the velvet matte or the rose gold accents?\n\nHi and welcome if you're new here! What's the last nail color you fell in love with?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoManicure",
+      "#EmeraldVelvetNails",
+      "#WinterFrenchTips",
+      "#LongOvalNails"
+    ],
+    "full_caption": "Celebrate New Year’s Eve with this luxe emerald velvet French glow ✨ Deep emerald matte velvet nails are perfectly paired with glossy rose gold accents and crisp crystal white tips. A single sparkling snowflake accent nail adds subtle festive magic. This is the Modesto manicure inspiration you want for this season's winter events — book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597 to secure yours today!\n\nWhich nail detail would you choose to highlight for your next winter mani — the velvet matte or the rose gold accents?\n\nHi and welcome if you're new here! What's the last nail color you fell in love with?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoManicure #EmeraldVelvetNails #WinterFrenchTips #LongOvalNails",
+    "alt_text": "A single hand with medium skin tone resting on dark green fabric, wearing four gold rings. Nails are almond-shaped with matte dark green polish and metallic gold tips. One nail features a white snowflake design. AI-generated image.",
+    "question": "Which nail detail would you choose to highlight for your next winter mani — the velvet matte or the rose gold accents?",
+    "welcome": "Hi and welcome if you're new here! What's the last nail color you fell in love with?",
+    "seo_phrase": "Modesto manicure",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "long oval",
+    "skin": "light tan",
+    "finish": "soft matte with glossy accents",
+    "color_focus": null,
+    "design": "Long oval nails with a soft matte deep emerald velvet base feature modern French tips outlined in ultra-thin glossy rose gold bands. Each tip showcases a delicate crisp crystal white crescent line just inside the rose gold border, creating a luminous layered effect. The ring finger is an accent nail with a small hand-painted crystal white snowflake at the cuticle, accented with tiny rose gold foil flakes shimmering softly. The interplay of soft matte velvet with glossy metallic and snowflake details evokes an elegant winter celebration look.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 3/10 - none",
+    "pose": "04-flat-on-knee",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long long oval nails, perfectly manicured, clean cuticles, flawless soft matte with glossy accents gel finish, with rose gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: deep emerald velvet, soft matte rose gold, glossy crystal white. Design: Long oval nails with a soft matte deep emerald velvet base feature modern French tips outlined in ultra-thin glossy rose gold bands. Each tip showcases a delicate crisp crystal white crescent line just inside the rose gold border, creating a luminous layered effect. The ring finger is an accent nail with a small hand-painted crystal white snowflake at the cuticle, accented with tiny rose gold foil flakes shimmering softly. The interplay of soft matte velvet with glossy metallic and snowflake details evokes an elegant winter celebration look. Technique emphasis: modern French tip variation. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft deep emerald velvet, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
