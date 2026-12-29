@@ -8980,5 +8980,53 @@
       "posted": "2026-12-28T18:56:15-08:00",
       "story_id": "1516884357076795"
     }
+  },
+  {
+    "id": "2026-12-29-winter-092019-2e3e0",
+    "date": "2026-12-29",
+    "created": "2026-12-29T09:20:19-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "Velvet Noir Sparkle",
+    "palette": [
+      "midnight black",
+      "champagne gold",
+      "silver glitter",
+      "glazed pearl"
+    ],
+    "palette_text": "midnight black, champagne gold, silver glitter, glazed pearl",
+    "technique": "velvet suede-look matte",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-29-winter-092019-2e3e0.jpg",
+    "feed_image": "posts/2026-12-29-winter-092019-2e3e0-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Step into the new year with these Velvet Noir Sparkle stilettos. Deep midnight black velvet matte contrasts with glowing champagne gold snowflakes and shimmering silver frost— a perfect luxe look for winter nights. Perfectly festive and bold, this set is inspired by the season’s richest textures and sparkling celebrations. Elevate your style with the best nails in Modesto, CA. Book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597 today.\n\nWhat winter sparkle detail would you add to make your own festive mani shine?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#VelvetMatteNails",
+      "#NewYearsEveNails",
+      "#WinterLuxury"
+    ],
+    "full_caption": "Step into the new year with these Velvet Noir Sparkle stilettos. Deep midnight black velvet matte contrasts with glowing champagne gold snowflakes and shimmering silver frost— a perfect luxe look for winter nights. Perfectly festive and bold, this set is inspired by the season’s richest textures and sparkling celebrations. Elevate your style with the best nails in Modesto, CA. Book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597 today.\n\nWhat winter sparkle detail would you add to make your own festive mani shine?\n\nSo happy you found us! What nail look are you planning next?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #VelvetMatteNails #NewYearsEveNails #WinterLuxury",
+    "alt_text": "Dark brown hand with long coffin-shaped nails. Four nails are matte black with vertical striped glitter, one nail is light beige with gold snowflake designs and small rhinestones. The hand rests on dark gray knitted fabric. AI-generated image.",
+    "question": "What winter sparkle detail would you add to make your own festive mani shine?",
+    "welcome": "So happy you found us! What nail look are you planning next?",
+    "seo_phrase": "best nails in Modesto, CA",
+    "style": "luxe",
+    "skin_step": "dark tan",
+    "length": "long",
+    "shape": "stiletto",
+    "skin": "dark tan, deep warm brown",
+    "finish": "glazed pearl",
+    "color_focus": null,
+    "design": "Long stiletto nails with a luxurious velvet suede-look matte finish in deep midnight black on all fingers except the ring finger. The ring finger features a glazed pearl base with delicate champagne gold snowflake accents embellished with tiny silver glitter dots to simulate frost crystals. Each midnight black nail is accented with thin vertical lines of silver glitter softly fading from the cuticle halfway down to add sparkle depth. The overall set radiates warm opulence against dark tan skin posed on a charcoal cashmere sweater.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 7/10 - none",
+    "pose": "02-diagonal-on-knit",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand seen from the back at a steep diagonal, fingers relaxed and gently curved, pointing down toward the lower left, resting on a soft knit surface; four long nails in sharp focus stacked diagonally from top to bottom, the thumb softly out of focus at the top left; very shallow depth of field. NAILS: long stiletto nails, perfectly manicured, clean cuticles, flawless glazed pearl gel finish, with champagne gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: midnight black, champagne gold, silver glitter, glazed pearl. Design: Long stiletto nails with a luxurious velvet suede-look matte finish in deep midnight black on all fingers except the ring finger. The ring finger features a glazed pearl base with delicate champagne gold snowflake accents embellished with tiny silver glitter dots to simulate frost crystals. Each midnight black nail is accented with thin vertical lines of silver glitter softly fading from the cuticle halfway down to add sparkle depth. The overall set radiates warm opulence against dark tan skin posed on a charcoal cashmere sweater. Technique emphasis: velvet suede-look matte. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
