@@ -1,5 +1,5 @@
 {
-  "ok": false,
-  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 3/10 - Index and thumb fingers appear fused at the base, unnatural finger anatomy | pose 6/10 - Thumb nail is cut off by the frame.",
-  "time": "2026-12-28 05:26 PM PT"
+  "ok": true,
+  "message": "Made 1 new post(s).",
+  "time": "2026-12-28 06:55 PM PT"
 }
