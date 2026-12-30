@@ -9207,5 +9207,53 @@
       "posted": "2026-12-30T09:25:32-08:00",
       "story_id": "1162269429748628"
     }
+  },
+  {
+    "id": "2026-12-30-winter-122311-4aa01",
+    "date": "2026-12-30",
+    "created": "2026-12-30T12:23:12-08:00",
+    "season": "winter",
+    "holiday": null,
+    "title": "Charcoal Gold Geometry",
+    "palette": [
+      "charcoal black",
+      "matte gold",
+      "soft white",
+      "glossy gold"
+    ],
+    "palette_text": "charcoal black, matte gold, soft white, glossy gold",
+    "technique": "gold wire-line geometric art",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-30-winter-122311-4aa01.jpg",
+    "feed_image": "posts/2026-12-30-winter-122311-4aa01-feed.jpg",
+    "slot": "noon",
+    "instagram": null,
+    "caption": "Step into winter elegance with these charcoal matte stilettos detailed in fine gold wire-line geometry. The soft white accent and crystal touches bring frosty luxury that's both modern and timeless 🌟 Perfect inspiration for your next gel nails in Modesto. Book your luxe look today at Venetian Nail Spa — link in bio or call 209-408-8597.\n\nWhat do you love most about geometric nail art for winter?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#SoftMatteNails",
+      "#WinterNailArt",
+      "#StilettoNails"
+    ],
+    "full_caption": "Step into winter elegance with these charcoal matte stilettos detailed in fine gold wire-line geometry. The soft white accent and crystal touches bring frosty luxury that's both modern and timeless 🌟 Perfect inspiration for your next gel nails in Modesto. Book your luxe look today at Venetian Nail Spa — link in bio or call 209-408-8597.\n\nWhat do you love most about geometric nail art for winter?\n\nJust found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #SoftMatteNails #WinterNailArt #StilettoNails",
+    "alt_text": "A single hand with medium skin tone and long almond-shaped nails is resting on a dark knit fabric. Nails are matte black with gold geometric line designs and one white accent nail with gold and pearl details. AI-generated image.",
+    "question": "What do you love most about geometric nail art for winter?",
+    "welcome": "Just found us? Welcome to Venetian Nail Spa! What's your favorite nail shape right now?",
+    "seo_phrase": "gel nails in Modesto",
+    "style": "luxe",
+    "skin_step": "medium tan",
+    "length": "long",
+    "shape": "soft stiletto",
+    "skin": "medium tan",
+    "finish": "soft matte with glossy accents",
+    "color_focus": null,
+    "design": "One visible hand with long soft stiletto nails posed over a charcoal cashmere sweater background. The nails have a sophisticated charcoal black soft matte base. Each nail is detailed with delicate, thin gold wire-line geometric art in matte gold, creating abstract shapes that vary subtly across the nails. Glossy gold accents highlight some geometric segments, adding depth and shine. The ring finger has an accent design featuring a small glossy gold triangle framed by soft white matte negative space, enhanced with tiny gold crystal dots like sparkling frost.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 7/10 - none",
+    "pose": "07-resting-at-table",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting on a soft knit fabric at a cozy table setting, seen from the back, fingers relaxed and gently curved, pointing down toward the lower left and slightly spread so all four nails are clearly visible; the thumb is hidden; a gold ring with a deep red stone on one finger and a thin gold band on another; warm candle-lit, softly blurred background. NAILS: long soft stiletto nails, perfectly manicured, clean cuticles, flawless soft matte with glossy accents gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: charcoal black, matte gold, soft white, glossy gold. Design: One visible hand with long soft stiletto nails posed over a charcoal cashmere sweater background. The nails have a sophisticated charcoal black soft matte base. Each nail is detailed with delicate, thin gold wire-line geometric art in matte gold, creating abstract shapes that vary subtly across the nails. Glossy gold accents highlight some geometric segments, adding depth and shine. The ring finger has an accent design featuring a small glossy gold triangle framed by soft white matte negative space, enhanced with tiny gold crystal dots like sparkling frost. Technique emphasis: gold wire-line geometric art. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, medium tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
