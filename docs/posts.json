@@ -9151,5 +9151,52 @@
       "posted": "2026-12-29T17:19:29-08:00",
       "story_id": "30036998102583236"
     }
+  },
+  {
+    "id": "2026-12-30-winter-092442-93df8",
+    "date": "2026-12-30",
+    "created": "2026-12-30T09:24:42-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "New Year's Chrome Glow",
+    "palette": [
+      "black",
+      "gold",
+      "silver glitter"
+    ],
+    "palette_text": "black, gold, silver glitter",
+    "technique": "reverse French (color at the cuticle)",
+    "background": "ivory chunky knit sweater",
+    "image": "posts/2026-12-30-winter-092442-93df8.jpg",
+    "feed_image": "posts/2026-12-30-winter-092442-93df8-feed.jpg",
+    "slot": "morning",
+    "instagram": null,
+    "caption": "Step into the New Year with this striking luxe chrome glow. Black mirror chrome meets regal gold reverse French tips, finished with sparkling silver glitter and delicate snowflake accents ❄️. Inspired by winter nights and festive glamour, this look is pure celebration. For top Modesto nail art, book your spot at Venetian Nail Spa (link in bio) or call 209-408-8597 to shine bright this season.\n\nWhich detail of this New Year's Eve mani catches your eye the most?\n\nJust discovering us? Welcome! What's your go-to manicure style?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#ModestoNails",
+      "#VenetianNailSpaModesto",
+      "#MirrorChromeNails",
+      "#NewYearsNails",
+      "#AlmondShapeNails"
+    ],
+    "full_caption": "Step into the New Year with this striking luxe chrome glow. Black mirror chrome meets regal gold reverse French tips, finished with sparkling silver glitter and delicate snowflake accents ❄️. Inspired by winter nights and festive glamour, this look is pure celebration. For top Modesto nail art, book your spot at Venetian Nail Spa (link in bio) or call 209-408-8597 to shine bright this season.\n\nWhich detail of this New Year's Eve mani catches your eye the most?\n\nJust discovering us? Welcome! What's your go-to manicure style?\n\n✨ AI-generated design inspiration\n.\n#ModestoNails #VenetianNailSpaModesto #MirrorChromeNails #NewYearsNails #AlmondShapeNails",
+    "alt_text": "A single hand with long stiletto-shaped nails painted black with gold glitter edges and a gold and rhinestone snowflake design on the middle finger. The hand has a warm skin tone and wears two gold rings, set against a beige knitted fabric background. AI-generated image.",
+    "question": "Which detail of this New Year's Eve mani catches your eye the most?",
+    "welcome": "Just discovering us? Welcome! What's your go-to manicure style?",
+    "seo_phrase": "Modesto nail art",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "almond",
+    "skin": "light tan",
+    "finish": "mirror chrome",
+    "color_focus": null,
+    "design": "One visible hand with long almond-shaped nails over light tan skin, posed on an ivory chunky knit sweater. The nails feature a luxurious black mirror chrome base with a refined reverse French tip in sparkling gold at the cuticle area. The ring finger accent nail has a delicate hand-painted small gold snowflake adorned with tiny silver glitter crystals that catch the light. Each nail is framed with a thin line of silver glitter along the edges, adding a frosty frost effect that contrasts beautifully with the deep black chrome and warm gold accents, creating a look perfect for New Year's Eve festivities.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 6/10 - none",
+    "pose": "03-curled-claw-denim",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand with the fingers loosely curled toward the camera, seen from the back of the fingers, nails pointing to the right and stacked one above another like steps, fingertips resting near the frayed edge of fabric; two gold rings on the fingers; warm, softly blurred background. NAILS: long almond nails, perfectly manicured, clean cuticles, flawless mirror chrome gel finish, with gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: black, gold, silver glitter. Design: One visible hand with long almond-shaped nails over light tan skin, posed on an ivory chunky knit sweater. The nails feature a luxurious black mirror chrome base with a refined reverse French tip in sparkling gold at the cuticle area. The ring finger accent nail has a delicate hand-painted small gold snowflake adorned with tiny silver glitter crystals that catch the light. Each nail is framed with a thin line of silver glitter along the edges, adding a frosty frost effect that contrasts beautifully with the deep black chrome and warm gold accents, creating a look perfect for New Year's Eve festivities. Technique emphasis: reverse French (color at the cuticle). Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft ivory chunky knit sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
