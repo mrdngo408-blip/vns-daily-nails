@@ -9264,5 +9264,53 @@
       "posted": "2026-12-30T12:23:55-08:00",
       "story_id": "1513128187436373"
     }
+  },
+  {
+    "id": "2026-12-30-winter-172439-49069",
+    "date": "2026-12-30",
+    "created": "2026-12-30T17:24:39-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "Golden Velvet Crackle Glam",
+    "palette": [
+      "black velvet",
+      "rose gold foil",
+      "deep warm brown",
+      "snowflake white"
+    ],
+    "palette_text": "black velvet, rose gold foil, deep warm brown, snowflake white",
+    "technique": "crackled gold foil",
+    "background": "white faux fur throw",
+    "image": "posts/2026-12-30-winter-172439-49069.jpg",
+    "feed_image": "posts/2026-12-30-winter-172439-49069-feed.jpg",
+    "slot": "evening",
+    "instagram": null,
+    "caption": "Celebrate New Year's Eve with a luxe twist on winter glam. This long square set pairs rich black velvet cat-eye polish with crackled rose gold foil for an opulent shimmer. The snowflake accent nail brings frosty elegance perfect for the season. Inspired by winter nights in the Central Valley nail salon, this look radiates warmth and celebration. Ready to sparkle into the new year? Book your luxe mani at Venetian Nail Spa — link in bio or call 209-408-8597.✨\n\nWhich nail detail would you choose to highlight for your next winter mani — velvet texture or shimmer sparkle?\n\nNew to our page? Welcome! What colors are you wearing on your nails this season?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#CentralValleyNails",
+      "#VelvetCatEye",
+      "#NewYearsNails",
+      "#GoldFoilNails"
+    ],
+    "full_caption": "Celebrate New Year's Eve with a luxe twist on winter glam. This long square set pairs rich black velvet cat-eye polish with crackled rose gold foil for an opulent shimmer. The snowflake accent nail brings frosty elegance perfect for the season. Inspired by winter nights in the Central Valley nail salon, this look radiates warmth and celebration. Ready to sparkle into the new year? Book your luxe mani at Venetian Nail Spa — link in bio or call 209-408-8597.✨\n\nWhich nail detail would you choose to highlight for your next winter mani — velvet texture or shimmer sparkle?\n\nNew to our page? Welcome! What colors are you wearing on your nails this season?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #CentralValleyNails #VelvetCatEye #NewYearsNails #GoldFoilNails",
+    "alt_text": "A dark-skinned left hand with long coffin-shaped nails showing a black and gold marble design on four fingers and a white nail with a gold snowflake design on the ring finger. The hand wears gold rings and a cream knit sleeve is visible. AI-generated image.",
+    "question": "Which nail detail would you choose to highlight for your next winter mani — velvet texture or shimmer sparkle?",
+    "welcome": "New to our page? Welcome! What colors are you wearing on your nails this season?",
+    "seo_phrase": "Central Valley nail salon",
+    "style": "luxe",
+    "skin_step": "dark tan",
+    "length": "long",
+    "shape": "square",
+    "skin": "dark tan, deep warm brown",
+    "finish": "velvet cat-eye",
+    "color_focus": null,
+    "design": "One visible hand with dark tan skin displaying long square nails coated in a rich black velvet cat-eye finish. Each nail is enhanced with delicate rose gold crackled foil art that glimmers luxuriously under light. The ring finger features a frosted white base with an elegant hand-painted rose gold and crystal snowflake accent, adding a refined winter sparkle. The nails are posed over a plush white faux fur throw to highlight the deep hues and metallic shimmer.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 3/10 - none",
+    "pose": "04-flat-on-knee",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single hand resting flat on a fabric-covered knee, seen from directly above, fingers straight and slightly spread pointing to the upper right, a cozy sweater cuff at the wrist, the thumb relaxed at the bottom of the frame; thin gold rings on two fingers. NAILS: long square nails, perfectly manicured, clean cuticles, flawless velvet cat-eye gel finish, with rose gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: black velvet, rose gold foil, deep warm brown, snowflake white. Design: One visible hand with dark tan skin displaying long square nails coated in a rich black velvet cat-eye finish. Each nail is enhanced with delicate rose gold crackled foil art that glimmers luxuriously under light. The ring finger features a frosted white base with an elegant hand-painted rose gold and crystal snowflake accent, adding a refined winter sparkle. The nails are posed over a plush white faux fur throw to highlight the deep hues and metallic shimmer. Technique emphasis: crackled gold foil. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft white faux fur throw, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, dark tan, deep warm brown skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
