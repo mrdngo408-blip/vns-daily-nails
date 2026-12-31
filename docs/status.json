@@ -1,5 +1,5 @@
 {
-  "ok": true,
-  "message": "Made 1 new post(s).",
-  "time": "2026-12-31 09:18 AM PT"
+  "ok": false,
+  "message": "Made 0 post(s), then failed: RuntimeError: Every image failed the hand check, so nothing was saved or posted: pose 3/10 - excessively elongated index finger and nail that appears unnatural and disproportionate | pose 3/10 - The pinky finger appears unnaturally bent and disproportionate compared to the rest of the hand, suggesting anatomical ",
+  "time": "2026-12-31 01:24 PM PT"
 }
