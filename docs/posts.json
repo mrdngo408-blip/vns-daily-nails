@@ -9435,5 +9435,53 @@
       "posted": "2026-12-31T15:27:03-08:00",
       "story_id": "2163002951245093"
     }
+  },
+  {
+    "id": "2026-12-31-winter-181705-30d12",
+    "date": "2026-12-31",
+    "created": "2026-12-31T18:17:05-08:00",
+    "season": "winter",
+    "holiday": "New Year's Eve (black, gold and glitter)",
+    "title": "Regal Burgundy Emerald Fade",
+    "palette": [
+      "burgundy velvet",
+      "deep emerald",
+      "champagne gold",
+      "crystal sparkle"
+    ],
+    "palette_text": "burgundy velvet, deep emerald, champagne gold, crystal sparkle",
+    "technique": "gradient that deepens finger by finger",
+    "background": "charcoal cashmere sweater",
+    "image": "posts/2026-12-31-winter-181705-30d12.jpg",
+    "feed_image": "posts/2026-12-31-winter-181705-30d12-feed.jpg",
+    "slot": "evening",
+    "instagram": null,
+    "caption": "Elevate your Modesto manicure this season with a regal fade from burgundy velvet to deep emerald, kissed with champagne gold veins and sparkling crystal snowflakes. This luxe sheer jelly gradient dazzles with frost and velvet effects, perfect for your New Year's Eve celebration. Inspired by winter’s richest jewel tones, it’s the season’s ultimate statement. Ready for your own exquisite look? Book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich jewel tone would you love to wear on your nails this winter?\n\nFirst time here? Welcome to Venetian Nail Spa! Are you more of a classic or a bold nail person?\n\n✨ AI-generated design inspiration",
+    "hashtags": [
+      "#VenetianNailSpaModesto",
+      "#ModestoNails",
+      "#WinterNailArt",
+      "#GradientNails",
+      "#LongOvalNails"
+    ],
+    "full_caption": "Elevate your Modesto manicure this season with a regal fade from burgundy velvet to deep emerald, kissed with champagne gold veins and sparkling crystal snowflakes. This luxe sheer jelly gradient dazzles with frost and velvet effects, perfect for your New Year's Eve celebration. Inspired by winter’s richest jewel tones, it’s the season’s ultimate statement. Ready for your own exquisite look? Book your appointment at Venetian Nail Spa (link in bio) or call 209-408-8597.\n\nWhich jewel tone would you love to wear on your nails this winter?\n\nFirst time here? Welcome to Venetian Nail Spa! Are you more of a classic or a bold nail person?\n\n✨ AI-generated design inspiration\n.\n#VenetianNailSpaModesto #ModestoNails #WinterNailArt #GradientNails #LongOvalNails",
+    "alt_text": "A left hand with medium-length nails in an almond shape. Nails are painted with a winter-themed design featuring dark green, purple, and burgundy colors with delicate gold lines and snowflake decorations. The hand rests on dark knitted fabric. AI-generated image.",
+    "question": "Which jewel tone would you love to wear on your nails this winter?",
+    "welcome": "First time here? Welcome to Venetian Nail Spa! Are you more of a classic or a bold nail person?",
+    "seo_phrase": "Modesto manicure",
+    "style": "luxe",
+    "skin_step": "light tan",
+    "length": "long",
+    "shape": "long oval",
+    "skin": "light tan",
+    "finish": "sheer jelly",
+    "color_focus": "burgundy, emerald and gold",
+    "design": "Long oval nails on a light tan hand feature a sheer jelly base that transitions in a gradient deepening from burgundy velvet on the pinky to deep emerald on the thumb. Each nail has a smooth velvet matte texture with subtle champagne gold veins swirling softly from cuticles to tips. The ring finger is the accent nail showcasing a delicate cluster of tiny crystal sparkle snowflakes against the deep emerald velvet, accented with fine gold shimmer details creating an elegant frost effect. The overall appearance is luxurious with soft shimmer and depth, perfectly coordinated for a festive New Year's Eve look.",
+    "image_model": "gpt-image-2+pose",
+    "hand_check": "pose 6/10 - none",
+    "pose": "01-curled-over-fabric",
+    "text_model": "gpt-4.1-mini",
+    "prompt": "Ultra-realistic luxury beauty-editorial close-up photograph of ONE woman's hand. POSE (copy the reference photo exactly): a single left hand seen from the back, entering from the right side of the frame, fingers pointing to the left and gently curled, resting on and lightly holding a fold of soft fabric. The index finger is on top, then middle, ring and pinky stacked diagonally below it, each slightly lower and more curled, softly separated so all four nails are fully visible. The thumb is tucked behind the fabric and not visible. Camera slightly above, close crop from the knuckles to the nail tips, hand centered. A thin dainty gold band on the ring finger. NAILS: long long oval nails, perfectly manicured, clean cuticles, flawless sheer jelly gel finish, with champagne gold accents where the design calls for them. All visible nails form one coordinated salon set. Small crystals are fine where the design calls for them. Color palette: burgundy velvet, deep emerald, champagne gold, crystal sparkle. Design: Long oval nails on a light tan hand feature a sheer jelly base that transitions in a gradient deepening from burgundy velvet on the pinky to deep emerald on the thumb. Each nail has a smooth velvet matte texture with subtle champagne gold veins swirling softly from cuticles to tips. The ring finger is the accent nail showcasing a delicate cluster of tiny crystal sparkle snowflakes against the deep emerald velvet, accented with fine gold shimmer details creating an elegant frost effect. The overall appearance is luxurious with soft shimmer and depth, perfectly coordinated for a festive New Year's Eve look. Technique emphasis: gradient that deepens finger by finger. Seasonal mood (winter): snowflake and crystal accents, velvet and frost effects. Festive interpretation of New Year's Eve (black, gold and glitter); faithfully render the recipe’s selected motifs as nail art, including cute Christmas characters when specified. Background: soft charcoal cashmere sweater, out of focus. Anatomically perfect: exactly ONE hand and nothing else (no second hand, no extra fingers). Every visible finger has exactly three natural segments and natural knuckle creases, attached naturally to the hand, none fused, bent backwards, duplicated or missing; correct finger lengths (middle longest, pinky shortest); one nail per finger, every nail fully inside the frame. Realistic skin texture and fine lines, elegant slim fingers, light tan skin tone. Nails razor sharp and in focus, background softly out of focus. Soft natural window light with gentle highlights on the gloss. Tall vertical portrait composition. No text, no letters, no logos, no watermarks, no brand names.",
+    "quality": "medium"
   }
 ]
