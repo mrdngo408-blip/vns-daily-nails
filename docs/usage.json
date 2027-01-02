@@ -1,9 +1,5 @@
 {
   "days": {
-    "2026-11-01": {
-      "images": 18,
-      "cost": 5.4
-    },
     "2026-11-02": {
       "images": 13,
       "cost": 1.04,
@@ -241,6 +237,10 @@
     "2027-01-01": {
       "images": 4,
       "cost": 0.32
+    },
+    "2027-01-02": {
+      "images": 1,
+      "cost": 0.08
     }
   },
   "months": {
@@ -254,8 +254,8 @@
       "cost": 10.4
     },
     "2027-01": {
-      "images": 4,
-      "cost": 0.32
+      "images": 5,
+      "cost": 0.4
     }
   },
   "note": "Nov 1 setup/testing estimated at 18 images",
